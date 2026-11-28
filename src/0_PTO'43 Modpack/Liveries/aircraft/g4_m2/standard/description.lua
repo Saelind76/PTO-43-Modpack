@@ -13,7 +13,7 @@ livery = {
      {"cowl",  			SPECULAR,	"Cowl_specular", 			true},
      {"G4M2_Cockpit",  		NORMAL_MAP,	"G4M2__Cockpit", 			true};
      {"Underside",  			NORMAL_MAP,	"G4M2_Underside", 			true};
-     {"G4M2_Colour",  		NORMAL_MAP,	"G4M2_ Colour", 			true};
+     {"G4M2_Colour",  		NORMAL_MAP,	"G4M2_Colour", 			true};
      {"G4M2_Colour",  		SPECULAR,	"G4M2_Colour_SPEC", 		true};
 
 }

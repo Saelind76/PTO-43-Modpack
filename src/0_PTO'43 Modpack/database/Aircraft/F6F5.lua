@@ -232,8 +232,7 @@ F6F5_Hellcat =  {
 --	mapclasskey 		= "P0091000025",
 	mapclasskey 		= "P0091000024",
 --	attribute  			= {wsType_Air, wsType_Airplane, wsType_Fighter, WSTYPE_PLACEHOLDER ,"Battleplanes",},
-	attribute  			= {wsType_Air, wsType_Airplane, wsType_Fighter, FA_18C,
-        "Multirole fighters", "Refuelable",},
+	attribute = {wsType_Air, wsType_Airplane, wsType_Fighter, WSTYPE_PLACEHOLDER, "Fighters"},
 	Categories 			= {"{78EFB7A2-FD52-4b57-A6A6-3BF0E1D6555F}", "Interceptor",},	
 -------------------------------
 ---- Primo valore    : avanti/indietro (x)
@@ -292,7 +291,7 @@ F6F5_Hellcat =  {
     bank_angle_max           = 65,
     has_afteburner           = false,
     has_speedbrake           = true,
-    flaps_maneuver           = 0.3,
+    flaps_maneuver           = 1.0, -- AI-CAL 2026-11-27: flaps de despegue/maniobra de la IA (antes 0.3)
     range                    = 1521,
     RCS                      = 2.5,
     IR_emission_coeff        = 0.2,
@@ -531,16 +530,16 @@ SFM_Data = {
 
         table_data = {
             --      M     Cx0      Cya      B       B4     Omxmax  Aldop  Cymax
-            [1]  = {0.00, 0.02748, 0.069, 0.08399, 0.27039, 0.047, 12.10, 1.028}, -- Static / Taxi
-            [2]  = {0.08, 0.02748, 0.069, 0.08453, 0.18927, 0.328, 14.77, 1.206}, --Clean Stall Speed (Vs) / Deep Dogfight
-            [3]  = {0.15, 0.02683, 0.070, 0.08592, 0.16223, 0.703, 16.39, 1.315}, -- Zoom Climb Threshold / Final Approach
-            [4]  = {0.24, 0.02608, 0.071, 0.08913, 0.09464, 1.031, 16.40, 1.370}, -- Corner Speed / Optimal Sustained Turn
-            [5]  = {0.34, 0.02540, 0.073, 0.09497, 0.07030, 1.172, 16.40, 1.343}, -- High Energy Combat / Peak Roll Rate
-            [6]  = {0.44, 0.02498, 0.077, 0.10416, 0.05408, 0.867, 14.60, 1.165}, -- Max Level Speed (Vmax) / Fast Cruise
-            [7]  = {0.55, 0.02498, 0.078, 0.12042, 0.10815, 0.524, 10.88, 0.891}, -- Dive Entry (Vne) / Heavy Control Stiffening
-            [8]  = {0.65, 0.02504, 0.073, 0.14544, 0.27039, 0.308, 8.44, 0.658}, -- Wave Drag Onset (M_CR) / Roll Lockout
-            [9]  = {0.75, 0.03319, 0.057, 0.19198, 1.08155, 0.164, 7.19, 0.438}, -- Transonic Drag Divergence (M_DD)
-            [10] = {0.85, 0.09397, 0.038, 0.30267, 4.32619, 0.062, 5.96, 0.247}, -- Terminal Structural Shock / Safety Limit
+            [1]  = {0.00, 0.01814, 0.069, 0.08399, 0.27039, 0.047, 12.10, 1.028}, -- Static / Taxi
+            [2]  = {0.08, 0.01814, 0.069, 0.08453, 0.18927, 0.328, 14.77, 1.206}, --Clean Stall Speed (Vs) / Deep Dogfight
+            [3]  = {0.15, 0.01771, 0.070, 0.08592, 0.16223, 0.703, 16.39, 1.315}, -- Zoom Climb Threshold / Final Approach
+            [4]  = {0.24, 0.01721, 0.071, 0.08913, 0.09464, 1.031, 16.40, 1.370}, -- Corner Speed / Optimal Sustained Turn
+            [5]  = {0.34, 0.01676, 0.073, 0.09497, 0.07030, 1.172, 16.40, 1.343}, -- High Energy Combat / Peak Roll Rate
+            [6]  = {0.44, 0.01649, 0.077, 0.10416, 0.05408, 0.867, 14.60, 1.165}, -- Max Level Speed (Vmax) / Fast Cruise
+            [7]  = {0.55, 0.01649, 0.078, 0.12042, 0.10815, 0.524, 10.88, 0.891}, -- Dive Entry (Vne) / Heavy Control Stiffening
+            [8]  = {0.65, 0.01653, 0.073, 0.14544, 0.27039, 0.308, 8.44, 0.658}, -- Wave Drag Onset (M_CR) / Roll Lockout
+            [9]  = {0.75, 0.02191, 0.057, 0.19198, 1.08155, 0.164, 7.19, 0.438}, -- Transonic Drag Divergence (M_DD)
+            [10] = {0.85, 0.06202, 0.038, 0.30267, 4.32619, 0.062, 5.96, 0.247}, -- Terminal Structural Shock / Safety Limit
         }, -- end of table_data
     }, -- end of aerodynamics
 
@@ -607,7 +606,8 @@ SFM_Data = {
         Nu_0                  = 1.20, -- Propeller static thrust coefficient at V=0
         Nu_1                  = 0.89, -- Propeller advance ratio (J) decay coefficient
         Nu_2                  = 0.0011, -- Helical tip Mach shock loss coefficient
-        N_indic_0             = 1580000, -- [W] Indicated thermodynamic power
+        -- AI-CAL 2026-11-27: ajuste SOLO para la IA (calibrado en DCS). Originales: N_indic_0 = 1580000; columna Cx0 x0.66; potencia x0.395
+        N_indic_0             = 624100, -- [W] Indicated thermodynamic power
         N_fr_0                = 0.040, -- Static mechanical friction mean effective pressure
         N_fr_1                = 0.001, -- Viscous friction decay with piston speed
         P_oil                 = 495438, -- [Pa] Engine oil operating pressure

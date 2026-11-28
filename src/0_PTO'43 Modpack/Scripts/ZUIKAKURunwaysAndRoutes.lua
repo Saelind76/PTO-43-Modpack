@@ -16,9 +16,9 @@ local LANE_Z     =    7.6   -- carriles en z = -LANE_Z (babor) y +LANE_Z (estrib
                             -- Jill (14.9 m): casi se tocan; con Jill sube LANE_Z a 8.0
 
 -- Despegue (spots de popa)
-local TO_ROWS         = 8      -- filas -> 2 aviones por fila
-local TO_FIRST_START  = -10.0  -- inicio de pista de la fila 1
-local TO_ROW_SPACING  = 14.0   -- separacion entre filas (avion ~11 m)
+local TO_ROWS         = 5  -- TO-LARGA 2026-11-28: filas -> 2 aviones por fila (antes 8 filas)
+local TO_FIRST_START  = -60.0  -- TO-LARGA 2026-11-28: inicio de pista de la fila 1 (antes -10.0: solo ~118 m de carrera)
+local TO_ROW_SPACING  = 12.0  -- TO-LARGA 2026-11-28: separacion entre filas (avion ~11 m; antes 14)
 local TO_HOLD_BACK    = 5.0    -- punto de espera = inicio de pista - 5
 local TO_CREEP        = 2.0    -- avance corto desde el spawn hasta el punto de espera
 local RUNWAY_WIDTH    = 14.0   -- ancho de la pista de cada carril

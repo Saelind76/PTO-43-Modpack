@@ -5,16 +5,15 @@ Created by Team PTO '43 (Hawkeye60 & Saelind76).
 
 ## Download
 
-1. **[1.0 BETA](https://github.com/Saelind76/PTO-43-Modpack/releases/tag/v1.0-beta)** — full mod
-2. **[Latest hotfix](https://github.com/Saelind76/PTO-43-Modpack/releases)** — currently [1.0.1](https://github.com/Saelind76/PTO-43-Modpack/releases/tag/v1.0.1-beta)
+**[BETA 1.2](https://github.com/Saelind76/PTO-43-Modpack/releases/tag/v1.2-beta)** — full mod, no other download needed.
 
-Install instructions are on the 1.0 release page. Changes: [CHANGELOG.md](CHANGELOG.md). Bugs and feedback: [Issues](https://github.com/Saelind76/PTO-43-Modpack/issues).
+Install instructions are on the release page. Changes: [CHANGELOG.md](CHANGELOG.md). Bugs and feedback: [Issues](https://github.com/Saelind76/PTO-43-Modpack/issues).
 
 ## In the current beta
 
 ### Aircraft
-- **United States:** Grumman F4F Wildcat, Grumman F6F Hellcat, Douglas SBD Dauntless, Bell P-39N Airacobra
-- **Japan:** [Mitsubishi A6M3 Model 32 Hamp](docs/JAP/Aircraft/A6M3_Zero_Hamp/info.md), [Nakajima Ki-43-II Hayabusa (Oscar)](docs/JAP/Aircraft/Ki-43_Hayabusa/info.md), [Kawasaki Ki-61 Hien (Tony)](docs/JAP/Aircraft/Ki-61_Hien/info.md), Kawasaki Ki-45 KAIc Toryu, Nakajima B6N Jill, Mitsubishi G4M2 Betty
+- **United States:** Grumman F4F Wildcat, Grumman F6F Hellcat, Douglas SBD Dauntless, Bell P-39N Airacobra, North American AT-6D Texan
+- **Japan:** [Mitsubishi A6M3 Model 32 Hamp](docs/JAP/Aircraft/A6M3_Zero_Hamp/info.md), [Nakajima Ki-43-II Hayabusa (Oscar)](docs/JAP/Aircraft/Ki-43_Hayabusa/info.md), [Kawasaki Ki-61 Hien (Tony)](docs/JAP/Aircraft/Ki-61_Hien/info.md), Kawasaki Ki-45 KAIc Toryu, Nakajima B6N Jill, Mitsubishi G4M2 Betty, [Nakajima Ki-44 Shoki (Tojo)](docs/JAP/Aircraft/Ki-44_Shoki/info.md)
 
 ### Naval
 - **United States:** CVL Independence, CA Baltimore, CL Cleveland class (incl. Montpelier), DD Cassin Young, T2 Cimarron oiler, Dale tanker
@@ -24,7 +23,7 @@ Install instructions are on the 1.0 release page. Changes: [CHANGELOG.md](CHANGE
 
 ### Aircraft
 - **United States:** Curtiss P-40M Warhawk, Vought F4U-1, Lockheed P-38G Lightning II, Grumman TBF-1 Avenger, North American B-25C/D Mitchell, Consolidated PBY-5 Catalina
-- **Japan:** [Nakajima Ki-44 Shoki (Tojo)](docs/JAP/Aircraft/Ki-44_Shoki/info.md), Nakajima B5N2 Kate, Aichi D3A2 Val, Mitsubishi Ki-21-II Sally, Yokosuka D4Y Judy, Kawanishi H8K2 Emily
+- **Japan:** Nakajima B5N2 Kate, Aichi D3A2 Val, Mitsubishi Ki-21-II Sally, Yokosuka D4Y Judy, Kawanishi H8K2 Emily
 
 ### Naval
 - **United States:** CV Saratoga, BB Massachusetts, BB Alabama, submarines

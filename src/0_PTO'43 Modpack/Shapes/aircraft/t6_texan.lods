@@ -1,0 +1,6 @@
+model = {
+    lods = {
+        {"t6_texan.edm", 100000.0};
+    };
+    collision_shell = "t6_texan_collision.edm";
+}

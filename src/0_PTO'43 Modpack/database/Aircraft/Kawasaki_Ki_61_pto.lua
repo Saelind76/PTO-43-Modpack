@@ -195,7 +195,8 @@ tand_gear_max           = 0.577, -- Gear suspension deflection parameter
 		
 		
 		
-		flaps_maneuver	=	0.33,
+		-- AI-TKO 2026-11-28: flaps de despegue de la IA (antes 0.5)
+		flaps_maneuver	=	1.0, -- AI-CAL 2026-11-27: flaps despegue/maniobra IA (antes 0.33)
 		wing_tip_pos = 	{-0.5,	-1.0,	4.8},
 		nose_gear_wheel_diameter	=	0.224,
 		main_gear_wheel_diameter	=	0.605,
@@ -343,21 +344,22 @@ SFM_Data = {
         -- Drag & high-lift coefficients
         cx_gear     = 0.0168, -- Landing gear parasite drag increment
         cx_flap     = 0.0441, -- Landing flaps parasite drag increment
-        cy_flap     = 0.3450, -- Landing flaps maximum lift increment
+        -- AI-TKO 2026-11-28: sustentacion de flaps x1.5 para despegar (antes 0.3450)
+        cy_flap     = 0.5175, -- Landing flaps maximum lift increment
         cx_brk      = 0.0000, -- Airbrake / dive flap parasite drag increment
 
         table_data = {
             --      M     Cx0      Cya      B       B4     Omxmax  Aldop  Cymax
-            [1]  = {0.00, 0.02524, 0.075, 0.06453, 0.27039, 0.053, 10.52, 1.028}, -- Static / Taxi
-            [2]  = {0.08, 0.02524, 0.075, 0.06495, 0.18927, 0.370, 12.97, 1.206}, --Clean Stall Speed (Vs) / Deep Dogfight
-            [3]  = {0.15, 0.02465, 0.076, 0.06602, 0.16223, 0.792, 14.47, 1.315}, -- Zoom Climb Threshold / Final Approach
-            [4]  = {0.24, 0.02396, 0.077, 0.06848, 0.09464, 1.162, 15.18, 1.370}, -- Corner Speed / Optimal Sustained Turn
-            [5]  = {0.34, 0.02334, 0.078, 0.07297, 0.07030, 1.320, 15.23, 1.343}, -- High Energy Combat / Peak Roll Rate
-            [6]  = {0.44, 0.02295, 0.078, 0.08003, 0.05408, 0.993, 13.81, 1.165}, -- Max Level Speed (Vmax) / Fast Cruise
-            [7]  = {0.55, 0.02295, 0.078, 0.09252, 0.10815, 0.624, 10.29, 0.891}, -- Dive Entry (Vne) / Heavy Control Stiffening
-            [8]  = {0.65, 0.02302, 0.078, 0.11175, 0.27039, 0.376, 7.31, 0.658}, -- Wave Drag Onset (M_CR) / Roll Lockout
-            [9]  = {0.75, 0.03151, 0.062, 0.14751, 1.08155, 0.201, 5.99, 0.438}, -- Transonic Drag Divergence (M_DD)
-            [10] = {0.85, 0.09365, 0.041, 0.23255, 4.32619, 0.075, 4.86, 0.247}, -- Terminal Structural Shock / Safety Limit
+            [1]  = {0.00, 0.01565, 0.075, 0.06453, 0.27039, 0.053, 10.52, 1.028}, -- Static / Taxi
+            [2]  = {0.08, 0.01565, 0.075, 0.06495, 0.18927, 0.370, 12.97, 1.206}, --Clean Stall Speed (Vs) / Deep Dogfight
+            [3]  = {0.15, 0.01528, 0.076, 0.06602, 0.16223, 0.792, 14.47, 1.315}, -- Zoom Climb Threshold / Final Approach
+            [4]  = {0.24, 0.01486, 0.077, 0.06848, 0.09464, 1.162, 15.18, 1.370}, -- Corner Speed / Optimal Sustained Turn
+            [5]  = {0.34, 0.01447, 0.078, 0.07297, 0.07030, 1.320, 15.23, 1.343}, -- High Energy Combat / Peak Roll Rate
+            [6]  = {0.44, 0.01423, 0.078, 0.08003, 0.05408, 0.993, 13.81, 1.165}, -- Max Level Speed (Vmax) / Fast Cruise
+            [7]  = {0.55, 0.01423, 0.078, 0.09252, 0.10815, 0.624, 10.29, 0.891}, -- Dive Entry (Vne) / Heavy Control Stiffening
+            [8]  = {0.65, 0.01427, 0.078, 0.11175, 0.27039, 0.376, 7.31, 0.658}, -- Wave Drag Onset (M_CR) / Roll Lockout
+            [9]  = {0.75, 0.01954, 0.062, 0.14751, 1.08155, 0.201, 5.99, 0.438}, -- Transonic Drag Divergence (M_DD)
+            [10] = {0.85, 0.05806, 0.041, 0.23255, 4.32619, 0.075, 4.86, 0.247}, -- Terminal Structural Shock / Safety Limit
         }, -- end of table_data
     }, -- end of aerodynamics
 
@@ -424,7 +426,8 @@ SFM_Data = {
         Nu_0                  = 1.20, -- Propeller static thrust coefficient at V=0
         Nu_1                  = 0.89, -- Propeller advance ratio (J) decay coefficient
         Nu_2                  = 0.0010, -- Helical tip Mach shock loss coefficient
-        N_indic_0             = 865000, -- [W] Indicated thermodynamic power
+        -- AI-CAL 2026-11-27: ajuste SOLO para la IA (calibrado en DCS). Originales: N_indic_0 = 865000; columna Cx0 x0.62; potencia x0.620
+        N_indic_0             = 536300, -- [W] Indicated thermodynamic power
         N_fr_0                = 0.040, -- Static mechanical friction mean effective pressure
         N_fr_1                = 0.001, -- Viscous friction decay with piston speed
         P_oil                 = 495438, -- [Pa] Engine oil operating pressure
@@ -495,6 +498,7 @@ SFM_Data = {
             construction = {durability = 3.5, skin = "CastIron", thickness = 0.015, spar = "Rod"},
             children = {"ROTOR"},
             failures = {
+                { "ENG0_WATER_RADIATOR_0_MEDIUM_LEAK", 0.55 },
                 { "ENG0_OIL_RADIATOR_0_PIERCED", 0.60 },
                 { "ENG0_OIL_HOSE_0_LEAK",        0.40 },
                 { "ENG0_JAMMED",                 0.15 },

@@ -23,9 +23,10 @@ GT.RunWays =
 		19.0,
 		0, 2.5, 2.8, 3.0, 3.0, 3.2, 3.5
 	},
--- Take-off run: -45.0 .. +72.0 (117.0 m), ends short of the deck's forward plateau (+74.66).
--- Taxi ends 4.5 m before the start (-49.5).
-	{{ -45.0, deck_level, deck_centre }, 360, 117.0, 15.0, 0, 2.5, 2.8, 3.0, 3.0, 3.2, 3.5 },
+-- TO-LARGA 2026-11-27 (en prueba). Antes: -45.0 .. +72.0 (117.0 m).
+-- Take-off run: -74.0 .. +72.0 (146.0 m), ends short of the deck's forward plateau (+74.66).
+-- Taxi ends 4.5 m before the start (-78.5).
+	{{ -74.0, deck_level, deck_centre }, 360, 146.0, 15.0, 0, 2.5, 2.8, 3.0, 3.0, 3.2, 3.5 },
 };
 GT.RunWays.RunwaysNumber = #GT.RunWays
 
@@ -51,16 +52,16 @@ GT.numParking = #GT.TaxiRoutes
 GT.TaxiForTORoutes =
 {
 	{ RunwayIdx = 1, Points = {	-- spot 1, port
-		{{ -72.0, deck_level, -4.5}, 1.0, 20.0},
-		{{ -69.5, deck_level, -4.5}, 4.0},
-		{{ -52.5, deck_level, -0.5}, 4.0},
-		{{ -49.5, deck_level, deck_centre}, 1.0},
+		{{ -86.0, deck_level, -4.5}, 1.0, 20.0},
+		{{ -84.5, deck_level, -4.5}, 4.0},
+		{{ -80.0, deck_level, -0.7}, 4.0},
+		{{ -78.5, deck_level, deck_centre}, 1.0},
 	}},
 	{ RunwayIdx = 1, Points = {	-- spot 2, starboard
-		{{ -72.0, deck_level,  4.5}, 1.0, 20.0},
-		{{ -69.5, deck_level,  4.5}, 4.0},
-		{{ -52.5, deck_level,  0.5}, 4.0},
-		{{ -49.5, deck_level, deck_centre}, 1.0},
+		{{ -86.0, deck_level,  4.5}, 1.0, 20.0},
+		{{ -84.5, deck_level,  4.5}, 4.0},
+		{{ -80.0, deck_level,  0.7}, 4.0},
+		{{ -78.5, deck_level, deck_centre}, 1.0},
 	}},
 }
 GT.TaxiForTORoutes.RoutesForTONumber = #GT.TaxiForTORoutes

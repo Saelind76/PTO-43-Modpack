@@ -1,11 +1,61 @@
 # Changelog — [PTO'43] Modpack
 
 All notable changes to the modpack. Newest version first.
-Hotfixes are cumulative: install **1.0 BETA** plus the **latest** hotfix.
+From 1.1 on, releases are full packages. Older hotfixes are cumulative on top of **1.0 BETA**.
 
 ## [Unreleased]
 
 _Nothing yet._
+
+## [1.2-beta] — 2026-11-28
+
+Full package. It replaces all earlier versions.
+
+### New aircraft: North American AT-6D Texan *(needs testing)*
+- Two crew figures, 12 liveries (default: USAAF / SNJ-5 natural metal), three .30 cal guns and five pylons, with collision and X-ray models.
+- **Its AI performance is not calibrated yet.**
+
+### AI flight performance (11 aircraft calibrated in flight)
+- Engine power and drag used by the AI were re-tuned on the A6M3, Ki-43, Ki-44, Ki-61, Ki-45, B6N2, G4M2, F4F, F6F, P-39 and SBD, based on AI test flights in DCS. These are AI tuning factors, not historical data.
+- The AI now uses takeoff flaps (full setting for the A6M3, Ki-61, B6N2, G4M2, F4F, F6F and SBD; first stage for the Ki-43, Ki-44, Ki-45 and P-39).
+- **Takeoff first:** the B6N2, G4M2 and SBD keep more power so they can take off, and the Ki-61 has more flap lift. In the last armed AI takeoff test all 13 takeoffs succeeded.
+
+### Carriers
+- **Independence:** longer takeoff run (117 m to 146 m).
+- **Zuikaku:** takeoff point moved aft for a longer run (about 118 m to 168 m). **The deck now has 10 spawn spots instead of 16**; check missions that place more aircraft on it.
+
+### Aircraft fixes
+- **F4F-4 and F6F:** removed modern leftover attributes (F/A-18C type, air refuelling).
+- **F4F-4 and Ki-44:** gun convergence angles fixed (DCS reads them in degrees).
+- **G4M2 Betty:** X-ray model disabled, because with it the AI engines stopped after a couple of minutes.
+- **Ki-61 and P-39:** water radiator damage now produces a leak.
+
+### Models and textures
+- **F4F-4:** new retexture and updated model *(needs testing)*.
+- **Ki-43:** fixed the hollow-looking pilot face.
+- **A6M3:** new pilot figure *(needs testing)*.
+- **Ki-44:** updated model *(needs testing)*.
+
+### Known issues
+- **AT-6D:** not tested in game yet. AI speed and climb may not match its data card. Please report if its AI engine stops after a few minutes.
+- **B6N2, G4M2 and SBD** climb much faster than their target values (the price of reliable takeoffs).
+- **F6F:** in the carrier test it dipped close to the water shortly after takeoff.
+- Landings and combat balance have not been validated with the new AI values.
+- The Ki-61 has not been re-measured in flight since its flap change.
+- G4M2 internal damage without the X-ray model has not been checked.
+- Carried over from earlier versions, not rechecked: G4M2 propellers look poor; A6M3 guns have no convergence set and may show no muzzle flash; A6M3 and Ki-45 wing bomb positions may need adjustment; USS Independence AA fire and Cleveland railings are unconfirmed.
+
+## [1.1-beta] — 2026-11-27
+
+Full package.
+
+### Added
+- Nakajima Ki-44 (Tojo): model, collision and X-ray models, drop tank and four liveries.
+
+### Changed *(needs testing)*
+- G4M2 Betty: updated model, textures and database entry; new X-721 livery.
+- Removed `Shapes/aircraft/g4_m2_blade.FBX` (a `g4m_blade.FBX` file was added).
+- Includes everything from 1.0.1.
 
 ## [1.0.1-beta] — 2026-11-26
 

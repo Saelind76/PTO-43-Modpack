@@ -313,7 +313,7 @@ tand_gear_max           = 0.577, -- Gear suspension deflection parameter
     stores_number            = 11,
     bank_angle_max           = 65,
     tanker_type              = 0,
-    flaps_maneuver           = 0.3,
+    flaps_maneuver           = 0.5, -- AI-CAL 2026-11-27: flaps despegue/maniobra IA (antes 0.3)
     range                    = 1050,
     RCS                      = 2.5,
     Ny_max_e                 = 8.0,
@@ -524,16 +524,16 @@ SFM_Data = {
 
         table_data = {
             --      M     Cx0      Cya      B       B4     Omxmax  Aldop  Cymax
-            [1]  = {0.00, 0.02825, 0.069, 0.08524, 0.41464, 0.068, 11.29, 0.917}, -- Static / Taxi
-            [2]  = {0.08, 0.02825, 0.069, 0.08579, 0.29025, 0.477, 13.67, 1.075}, --Clean Stall Speed (Vs) / Deep Dogfight
-            [3]  = {0.15, 0.02758, 0.070, 0.08721, 0.24879, 1.022, 15.13, 1.173}, -- Zoom Climb Threshold / Final Approach
-            [4]  = {0.24, 0.02681, 0.071, 0.09045, 0.14513, 1.498, 15.83, 1.222}, -- Corner Speed / Optimal Sustained Turn
-            [5]  = {0.34, 0.02612, 0.073, 0.09639, 0.10781, 1.703, 15.52, 1.198}, -- High Energy Combat / Peak Roll Rate
-            [6]  = {0.44, 0.02568, 0.077, 0.10571, 0.08293, 1.294, 13.52, 1.039}, -- Max Level Speed (Vmax) / Fast Cruise
-            [7]  = {0.55, 0.02568, 0.078, 0.12221, 0.16586, 0.834, 10.14, 0.794}, -- Dive Entry (Vne) / Heavy Control Stiffening
-            [8]  = {0.65, 0.02577, 0.073, 0.14761, 0.41464, 0.511, 8.01, 0.587}, -- Wave Drag Onset (M_CR) / Roll Lockout
-            [9]  = {0.75, 0.03470, 0.056, 0.19484, 1.65858, 0.272, 6.89, 0.391}, -- Transonic Drag Divergence (M_DD)
-            [10] = {0.85, 0.09857, 0.038, 0.30718, 6.63430, 0.102, 5.78, 0.220}, -- Terminal Structural Shock / Safety Limit
+            [1]  = {0.00, 0.01780, 0.069, 0.08524, 0.41464, 0.068, 11.29, 0.917}, -- Static / Taxi
+            [2]  = {0.08, 0.01780, 0.069, 0.08579, 0.29025, 0.477, 13.67, 1.075}, --Clean Stall Speed (Vs) / Deep Dogfight
+            [3]  = {0.15, 0.01738, 0.070, 0.08721, 0.24879, 1.022, 15.13, 1.173}, -- Zoom Climb Threshold / Final Approach
+            [4]  = {0.24, 0.01689, 0.071, 0.09045, 0.14513, 1.498, 15.83, 1.222}, -- Corner Speed / Optimal Sustained Turn
+            [5]  = {0.34, 0.01646, 0.073, 0.09639, 0.10781, 1.703, 15.52, 1.198}, -- High Energy Combat / Peak Roll Rate
+            [6]  = {0.44, 0.01618, 0.077, 0.10571, 0.08293, 1.294, 13.52, 1.039}, -- Max Level Speed (Vmax) / Fast Cruise
+            [7]  = {0.55, 0.01618, 0.078, 0.12221, 0.16586, 0.834, 10.14, 0.794}, -- Dive Entry (Vne) / Heavy Control Stiffening
+            [8]  = {0.65, 0.01624, 0.073, 0.14761, 0.41464, 0.511, 8.01, 0.587}, -- Wave Drag Onset (M_CR) / Roll Lockout
+            [9]  = {0.75, 0.02186, 0.056, 0.19484, 1.65858, 0.272, 6.89, 0.391}, -- Transonic Drag Divergence (M_DD)
+            [10] = {0.85, 0.06210, 0.038, 0.30718, 6.63430, 0.102, 5.78, 0.220}, -- Terminal Structural Shock / Safety Limit
         }, -- end of table_data
     }, -- end of aerodynamics
 
@@ -600,7 +600,8 @@ SFM_Data = {
         Nu_0                  = 1.20, -- Propeller static thrust coefficient at V=0
         Nu_1                  = 0.88, -- Propeller advance ratio (J) decay coefficient
         Nu_2                  = 0.0009, -- Helical tip Mach shock loss coefficient
-        N_indic_0             = 960000, -- [W] Indicated thermodynamic power
+        -- AI-CAL 2026-11-27: ajuste SOLO para la IA (calibrado en DCS). Originales: N_indic_0 = 960000; columna Cx0 x0.63; potencia x0.830
+        N_indic_0             = 796800, -- [W] Indicated thermodynamic power
         N_fr_0                = 0.040, -- Static mechanical friction mean effective pressure
         N_fr_1                = 0.001, -- Viscous friction decay with piston speed
         P_oil                 = 495438, -- [Pa] Engine oil operating pressure
@@ -734,7 +735,7 @@ Damage = verbose_to_dmg_properties({
             refractory = false,
             construction = {durability = 3.6, skin = "CastIron", thickness = 0.014, spar = "Rod"},
             failures = {
-                { "ENG0_WATER_RADIATOR_0_PIERCED", 0.55 },
+                { "ENG0_WATER_RADIATOR_0_MEDIUM_LEAK", 0.55 },
                 { "ENG0_OIL_RADIATOR_0_PIERCED",   0.45 },
                 { "ENG0_OIL_HOSE_0_LEAK",          0.35 },
                 { "ENG0_JAMMED",                   0.15 },

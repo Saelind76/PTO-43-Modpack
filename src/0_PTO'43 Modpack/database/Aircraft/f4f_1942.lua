@@ -174,7 +174,7 @@ f4f_1942 = {
     },
 
     mapclasskey     = "P0091000024",
-    attribute       = {wsType_Air, wsType_Airplane, wsType_Fighter, FA_18C, "Multirole fighters", "Refuelable"},
+    attribute = {wsType_Air, wsType_Airplane, wsType_Fighter, WSTYPE_PLACEHOLDER, "Fighters"},
     Categories      = {"{78EFB7A2-FD52-4b57-A6A6-3BF0E1D6555F}", "Interceptor"}, 
 
     ViewSettings = {
@@ -245,7 +245,7 @@ f4f_1942 = {
     main_gear_wheel_diameter = 0.63,
     
     tanker_type              = 0,
-    flaps_maneuver           = 0.3,
+    flaps_maneuver           = 1.0, -- AI-CAL 2026-11-27: flaps de despegue/maniobra de la IA (antes 0.3)
     range                    = 1521,
     RCS                      = 2.5,
     crew                     = 1,
@@ -254,7 +254,6 @@ f4f_1942 = {
     wing_tip_pos             = {-1.2, 0.25, 5.79},
     brakeshute_name          = 0,
     is_tanker                = false,
-    air_refuel_receptacle_pos= {6.731, 0.825, 0.492},
     engines_count            = 1,
     engines_nozzles = {
         [1] = {
@@ -353,8 +352,8 @@ f4f_1942 = {
             muzzle_pos_connector = "Gun_point_1",
             rates                = {750},
             effect_arg_number    = 350,
-            azimuth_initial      = -0.0066,
-            elevation_initial    =  0.0063,
+            azimuth_initial      = -0.379,
+            elevation_initial    =  0.364,
             supply_position      = {1.1104, -0.263, -2.727},
             count                = 240,
         }),
@@ -362,8 +361,8 @@ f4f_1942 = {
             muzzle_pos_connector = "Gun_point_2",
             rates                = {750},
             effect_arg_number    = 350,
-            azimuth_initial      = -0.0066,
-            elevation_initial    =  0.0063,
+            azimuth_initial      = -0.379,
+            elevation_initial    =  0.364,
             supply_position      = {1.1950, -0.288, -2.520},
             count                = 240,
         }),
@@ -371,8 +370,8 @@ f4f_1942 = {
             muzzle_pos_connector = "Gun_point_3",
             rates                = {750},
             effect_arg_number    = 350,
-            azimuth_initial      = -0.0066,
-            elevation_initial    =  0.0063,
+            azimuth_initial      = -0.379,
+            elevation_initial    =  0.364,
             supply_position      = {1.2870, -0.317, -2.306},
             count                = 240,
         }),
@@ -380,8 +379,8 @@ f4f_1942 = {
             muzzle_pos_connector = "Gun_point_4",
             rates                = {750},
             effect_arg_number    = 350,
-            azimuth_initial      =  0.0066,
-            elevation_initial    =  0.0063,
+            azimuth_initial      =  0.379,
+            elevation_initial    =  0.364,
             supply_position      = {1.2870, -0.381,  2.318},
             count                = 240,
         }),
@@ -389,8 +388,8 @@ f4f_1942 = {
             muzzle_pos_connector = "Gun_point_5",
             rates                = {750},
             effect_arg_number    = 350,
-            azimuth_initial      =  0.0066,
-            elevation_initial    =  0.0063,
+            azimuth_initial      =  0.379,
+            elevation_initial    =  0.364,
             supply_position      = {1.1940, -0.292,  2.532},
             count                = 240,
         }),
@@ -398,8 +397,8 @@ f4f_1942 = {
             muzzle_pos_connector = "Gun_point_6",
             rates                = {750},
             effect_arg_number    = 350,
-            azimuth_initial      =  0.0066,
-            elevation_initial    =  0.0063,
+            azimuth_initial      =  0.379,
+            elevation_initial    =  0.364,
             supply_position      = {1.1040, -0.268,  2.748},
             count                = 240,
         }),
@@ -454,16 +453,16 @@ SFM_Data = {
 
         table_data = {
             --      M     Cx0      Cya      B       B4     Omxmax  Aldop  Cymax
-            [1]  = {0.00, 0.02846, 0.069, 0.08323, 0.27039, 0.050, 12.15, 1.027}, -- Static / Taxi
-            [2]  = {0.08, 0.02846, 0.070, 0.08377, 0.18927, 0.348, 14.80, 1.205}, --Clean Stall Speed (Vs) / Deep Dogfight
-            [3]  = {0.15, 0.02779, 0.070, 0.08515, 0.16223, 0.746, 16.40, 1.315}, -- Zoom Climb Threshold / Final Approach
-            [4]  = {0.24, 0.02701, 0.071, 0.08832, 0.09464, 1.094, 16.40, 1.370}, -- Corner Speed / Optimal Sustained Turn
-            [5]  = {0.34, 0.02632, 0.074, 0.09411, 0.07030, 1.244, 16.40, 1.342}, -- High Energy Combat / Peak Roll Rate
-            [6]  = {0.44, 0.02588, 0.077, 0.10322, 0.05408, 0.870, 14.63, 1.164}, -- Max Level Speed (Vmax) / Fast Cruise
-            [7]  = {0.55, 0.02588, 0.078, 0.11933, 0.10815, 0.451, 10.97, 0.890}, -- Dive Entry (Vne) / Heavy Control Stiffening
-            [8]  = {0.65, 0.02617, 0.074, 0.14413, 0.27039, 0.233, 8.51, 0.658}, -- Wave Drag Onset (M_CR) / Roll Lockout
-            [9]  = {0.75, 0.03959, 0.057, 0.19025, 1.08155, 0.124, 7.26, 0.438}, -- Transonic Drag Divergence (M_DD)
-            [10] = {0.85, 0.11986, 0.038, 0.29994, 4.32619, 0.047, 6.04, 0.247}, -- Terminal Structural Shock / Safety Limit
+            [1]  = {0.00, 0.01309, 0.069, 0.08323, 0.27039, 0.050, 12.15, 1.027}, -- Static / Taxi
+            [2]  = {0.08, 0.01309, 0.070, 0.08377, 0.18927, 0.348, 14.80, 1.205}, --Clean Stall Speed (Vs) / Deep Dogfight
+            [3]  = {0.15, 0.01278, 0.070, 0.08515, 0.16223, 0.746, 16.40, 1.315}, -- Zoom Climb Threshold / Final Approach
+            [4]  = {0.24, 0.01242, 0.071, 0.08832, 0.09464, 1.094, 16.40, 1.370}, -- Corner Speed / Optimal Sustained Turn
+            [5]  = {0.34, 0.01211, 0.074, 0.09411, 0.07030, 1.244, 16.40, 1.342}, -- High Energy Combat / Peak Roll Rate
+            [6]  = {0.44, 0.01190, 0.077, 0.10322, 0.05408, 0.870, 14.63, 1.164}, -- Max Level Speed (Vmax) / Fast Cruise
+            [7]  = {0.55, 0.01190, 0.078, 0.11933, 0.10815, 0.451, 10.97, 0.890}, -- Dive Entry (Vne) / Heavy Control Stiffening
+            [8]  = {0.65, 0.01204, 0.074, 0.14413, 0.27039, 0.233, 8.51, 0.658}, -- Wave Drag Onset (M_CR) / Roll Lockout
+            [9]  = {0.75, 0.01821, 0.057, 0.19025, 1.08155, 0.124, 7.26, 0.438}, -- Transonic Drag Divergence (M_DD)
+            [10] = {0.85, 0.05514, 0.038, 0.29994, 4.32619, 0.047, 6.04, 0.247}, -- Terminal Structural Shock / Safety Limit
         }, -- end of table_data
     }, -- end of aerodynamics
 
@@ -530,7 +529,8 @@ SFM_Data = {
         Nu_0                  = 1.20, -- Propeller static thrust coefficient at V=0
         Nu_1                  = 0.87, -- Propeller advance ratio (J) decay coefficient
         Nu_2                  = 0.0010, -- Helical tip Mach shock loss coefficient
-        N_indic_0             = 890000, -- [W] Indicated thermodynamic power
+        -- AI-CAL 2026-11-27: ajuste SOLO para la IA (calibrado en DCS). Originales: N_indic_0 = 890000; columna Cx0 x0.46; potencia x0.630
+        N_indic_0             = 560700, -- [W] Indicated thermodynamic power
         N_fr_0                = 0.040, -- Static mechanical friction mean effective pressure
         N_fr_1                = 0.001, -- Viscous friction decay with piston speed
         P_oil                 = 495438, -- [Pa] Engine oil operating pressure

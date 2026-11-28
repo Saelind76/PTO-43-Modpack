@@ -1,0 +1,14 @@
+[PTO'43] North American AT-6D Texan - credits
+
+3D model
+  Derived from the FlightGear North American T-6 Texan by Emmanuel BARANGER (helijah)
+  http://helijah.free.fr/flightgear/hangar.htm
+  Licensed under the GNU General Public License v2 (see COPYING_GPLv2_AT6.txt)
+
+  Changes from the original: converted and reworked for DCS (EDM export, animations,
+  collision and X-ray models, materials, second crew figure, lua definition).
+  Source files of the modified model can be requested in the project's GitHub Issues:
+  https://github.com/Saelind76/PTO-43-Modpack/issues
+
+DCS integration
+  Team PTO '43

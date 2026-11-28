@@ -217,7 +217,7 @@ bank_angle_max 				= 65, -- Max bank angle (for AI)
 has_afteburner 				= false, -- AFB yes/no
 has_speedbrake 				= true, -- Speedbrake yes/no
 
-	flaps_maneuver 				= 0.3, -- Max flaps in take-off and maneuver (0.5 = 1st stage; 1.0 = 2nd stage) (for AI)
+	flaps_maneuver 				= 1.0, -- AI-CAL 2026-11-27: flaps despegue/maniobra IA (antes 0.3) -- Max flaps in take-off and maneuver (0.5 = 1st stage; 1.0 = 2nd stage) (for AI)
 	range 						= 665, -- Max range in km (for AI)
 	RCS 						= 2.5, -- Radar Cross Section m2
 	IR_emission_coeff 			= 0.1, -- Normal engine -- IR_emission_coeff = 1 is Su-27 without afterburner. It is reference.
@@ -485,16 +485,16 @@ SFM_Data = {
 
         table_data = {
             --      M     Cx0      Cya      B       B4     Omxmax  Aldop  Cymax
-            [1]  = {0.00, 0.03201, 0.068, 0.08709, 0.30468, 0.037, 11.69, 0.990}, -- Static / Taxi
-            [2]  = {0.08, 0.03201, 0.068, 0.08765, 0.21328, 0.259, 14.29, 1.162}, --Clean Stall Speed (Vs) / Deep Dogfight
-            [3]  = {0.15, 0.03125, 0.069, 0.08909, 0.18281, 0.555, 15.88, 1.267}, -- Zoom Climb Threshold / Final Approach
-            [4]  = {0.24, 0.03038, 0.070, 0.09241, 0.10664, 0.814, 16.40, 1.320}, -- Corner Speed / Optimal Sustained Turn
-            [5]  = {0.34, 0.02959, 0.073, 0.09847, 0.07922, 0.925, 16.30, 1.294}, -- High Energy Combat / Peak Roll Rate
-            [6]  = {0.44, 0.02910, 0.076, 0.10800, 0.06094, 0.666, 14.12, 1.122}, -- Max Level Speed (Vmax) / Fast Cruise
-            [7]  = {0.55, 0.02910, 0.078, 0.12486, 0.12187, 0.375, 10.36, 0.858}, -- Dive Entry (Vne) / Heavy Control Stiffening
-            [8]  = {0.65, 0.02947, 0.072, 0.15080, 0.30468, 0.208, 8.12, 0.634}, -- Wave Drag Onset (M_CR) / Roll Lockout
-            [9]  = {0.75, 0.04413, 0.056, 0.19906, 1.21873, 0.111, 6.90, 0.422}, -- Transonic Drag Divergence (M_DD)
-            [10] = {0.85, 0.12860, 0.038, 0.31384, 4.87490, 0.042, 5.70, 0.238}, -- Terminal Structural Shock / Safety Limit
+            [1]  = {0.00, 0.01921, 0.068, 0.26127, 0.30468, 0.037, 11.69, 0.990}, -- Static / Taxi
+            [2]  = {0.08, 0.01921, 0.068, 0.26295, 0.21328, 0.259, 14.29, 1.162}, --Clean Stall Speed (Vs) / Deep Dogfight
+            [3]  = {0.15, 0.01875, 0.069, 0.26727, 0.18281, 0.555, 15.88, 1.267}, -- Zoom Climb Threshold / Final Approach
+            [4]  = {0.24, 0.01823, 0.070, 0.27723, 0.10664, 0.814, 16.40, 1.320}, -- Corner Speed / Optimal Sustained Turn
+            [5]  = {0.34, 0.01775, 0.073, 0.29541, 0.07922, 0.925, 16.30, 1.294}, -- High Energy Combat / Peak Roll Rate
+            [6]  = {0.44, 0.01746, 0.076, 0.32400, 0.06094, 0.666, 14.12, 1.122}, -- Max Level Speed (Vmax) / Fast Cruise
+            [7]  = {0.55, 0.01746, 0.078, 0.37458, 0.12187, 0.375, 10.36, 0.858}, -- Dive Entry (Vne) / Heavy Control Stiffening
+            [8]  = {0.65, 0.01768, 0.072, 0.45240, 0.30468, 0.208, 8.12, 0.634}, -- Wave Drag Onset (M_CR) / Roll Lockout
+            [9]  = {0.75, 0.02648, 0.056, 0.59718, 1.21873, 0.111, 6.90, 0.422}, -- Transonic Drag Divergence (M_DD)
+            [10] = {0.85, 0.07716, 0.038, 0.94152, 4.87490, 0.042, 5.70, 0.238}, -- Terminal Structural Shock / Safety Limit
         }, -- end of table_data
     }, -- end of aerodynamics
 
@@ -561,7 +561,9 @@ SFM_Data = {
         Nu_0                  = 1.20, -- Propeller static thrust coefficient at V=0
         Nu_1                  = 0.87, -- Propeller advance ratio (J) decay coefficient
         Nu_2                  = 0.0011, -- Helical tip Mach shock loss coefficient
-        N_indic_0             = 1350000, -- [W] Indicated thermodynamic power
+        -- AI-CAL 2026-11-28: ajuste SOLO para la IA (calibrado en DCS). Originales: N_indic_0 = 1350000; columna Cx0 x0.60; potencia x0.37
+        -- AI-TKO 2026-11-28: prioridad despegue: 55 % de la potencia original 1350000 (antes 499500); columna B x3 (resistencia inducida)
+        N_indic_0             = 742500, -- [W] Indicated thermodynamic power
         N_fr_0                = 0.040, -- Static mechanical friction mean effective pressure
         N_fr_1                = 0.001, -- Viscous friction decay with piston speed
         P_oil                 = 495438, -- [Pa] Engine oil operating pressure

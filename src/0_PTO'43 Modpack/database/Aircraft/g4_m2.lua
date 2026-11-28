@@ -49,14 +49,15 @@ g4_m2 =  {
 	Name 				=   'g4_m2',
 	DisplayName			= _('[PTO43] Mitsubishi G4M-2 Betty'),
 	
-	-- Procedural FBX prop disabled (as in the standalone Betty mod): the EDM's own propellers look right.
-	-- propellorShapeType = "3ARG_PROC_BLUR",
-	-- propellorShapeName  = "g4_m2_blade.FBX",
+	propellorShapeType  = "3ARG_PROC_BLUR",
+	propellorShapeName  = "g4m_blade.FBX",  -- one blade, +Y radial, meters; discs: PROP_LOCATOR_0 = right (407/475), PROP_LOCATOR_1 = left (408/476)
+	propellorShapeBlurX = 1.0,
 	
 	Picture 			= "g4_m2.png",
 	Rate 				= 40, -- RewardPoint in Multiplayer
 	Shape 				= "g4_m2",
-	XRayShape           = "g4_m2_X-Ray",
+	-- AI-CAL 2026-11-28: XRayShape desactivado; con el, la IA pierde los motores a los ~134 s de vuelo a fondo.
+	-- XRayShape           = "g4_m2_X-Ray",
 	
 	shape_table_data 	= 
 	{
@@ -152,8 +153,8 @@ tand_gear_max           = 0.577, -- Gear suspension deflection parameter
 		average_fuel_consumption	=	0.302,
 		has_afteburner	=	false,
 		has_speedbrake	=	false,
-        main_gear_pos = 	{ 0.63, -1.99, 1.779},
-		nose_gear_pos = 	{-6.99, -1.20,	0},
+        main_gear_pos = 	{ 0.63, -1.82, 1.779},
+		nose_gear_pos = 	{-6.99, -1.17,	0},
 		nose_gear_wheel_diameter	=	0.319,
 		main_gear_wheel_diameter	=	0.683,
 		sound_name	=	"engine",
@@ -161,7 +162,7 @@ tand_gear_max           = 0.577, -- Gear suspension deflection parameter
 		stores_number	=	11,
 		bank_angle_max	=	30,
 		tanker_type	=	0,
-		flaps_maneuver	=	0.5,
+		flaps_maneuver	=	1.0, -- AI-CAL 2026-11-27: flaps despegue/maniobra IA (antes 0.5)
 		range	=	1015,
 		RCS	=	2.5,
 		Ny_max_e	=	6,
@@ -288,9 +289,8 @@ tand_gear_max           = 0.577, -- Gear suspension deflection parameter
             
 	
 	Pylons = {
-		-- One bomb-bay station (G4M2: one torpedo or one load of bombs). Fixed position as in the
-		-- standalone Betty mod.
-		pylon(1, 0, 0.85, -1.18, 0.0, {arg = 308, DisplayName = "Bomb bay"},
+		-- one bomb bay station (connector Pylon1, at the torpedo axis): one torpedo OR bombs
+		pylon(1, 0, 0, 0, 0, {use_full_connector_position = true, connector = "Pylon1", arg = 308, DisplayName = "Bomb bay"},
 		{
 			{ CLSID = "PTO_JP_TYPE91_TORPEDO", Type = 1, arg_increment = 0.0 },
 			{ CLSID = "PTO_JP_G4M_4X250KG",    arg_value = 0.50 },
@@ -330,16 +330,16 @@ SFM_Data = {
 
         table_data = {
             --      M     Cx0      Cya      B       B4     Omxmax  Aldop  Cymax
-            [1]  = {0.00, 0.03987, 0.077, 0.05892, 0.21113, 0.023, 10.88, 1.078}, -- Static / Taxi
-            [2]  = {0.08, 0.03987, 0.077, 0.05930, 0.14779, 0.162, 13.38, 1.264}, --Clean Stall Speed (Vs) / Deep Dogfight
-            [3]  = {0.15, 0.03893, 0.078, 0.06027, 0.12625, 0.347, 14.92, 1.379}, -- Zoom Climb Threshold / Final Approach
-            [4]  = {0.24, 0.03784, 0.078, 0.06252, 0.07389, 0.509, 15.91, 1.437}, -- Corner Speed / Optimal Sustained Turn
-            [5]  = {0.34, 0.03687, 0.078, 0.06662, 0.05489, 0.579, 16.11, 1.408}, -- High Energy Combat / Peak Roll Rate
-            [6]  = {0.44, 0.03625, 0.078, 0.07306, 0.04223, 0.405, 14.61, 1.221}, -- Max Level Speed (Vmax) / Fast Cruise
-            [7]  = {0.55, 0.03625, 0.078, 0.08447, 0.08445, 0.234, 10.93, 0.934}, -- Dive Entry (Vne) / Heavy Control Stiffening
-            [8]  = {0.65, 0.03625, 0.078, 0.10202, 0.21113, 0.130, 7.81, 0.690}, -- Wave Drag Onset (M_CR) / Roll Lockout
-            [9]  = {0.75, 0.03625, 0.063, 0.13467, 0.84451, 0.069, 6.26, 0.460}, -- Transonic Drag Divergence (M_DD)
-            [10] = {0.85, 0.03625, 0.042, 0.21231, 3.37803, 0.026, 5.08, 0.259}, -- Terminal Structural Shock / Safety Limit
+            [1]  = {0.00, 0.02592, 0.077, 0.05892, 0.21113, 0.023, 10.88, 1.078}, -- Static / Taxi
+            [2]  = {0.08, 0.02592, 0.077, 0.05930, 0.14779, 0.162, 13.38, 1.264}, --Clean Stall Speed (Vs) / Deep Dogfight
+            [3]  = {0.15, 0.02530, 0.078, 0.06027, 0.12625, 0.347, 14.92, 1.379}, -- Zoom Climb Threshold / Final Approach
+            [4]  = {0.24, 0.02460, 0.078, 0.06252, 0.07389, 0.509, 15.91, 1.437}, -- Corner Speed / Optimal Sustained Turn
+            [5]  = {0.34, 0.02397, 0.078, 0.06662, 0.05489, 0.579, 16.11, 1.408}, -- High Energy Combat / Peak Roll Rate
+            [6]  = {0.44, 0.02356, 0.078, 0.07306, 0.04223, 0.405, 14.61, 1.221}, -- Max Level Speed (Vmax) / Fast Cruise
+            [7]  = {0.55, 0.02356, 0.078, 0.08447, 0.08445, 0.234, 10.93, 0.934}, -- Dive Entry (Vne) / Heavy Control Stiffening
+            [8]  = {0.65, 0.02356, 0.078, 0.10202, 0.21113, 0.130, 7.81, 0.690}, -- Wave Drag Onset (M_CR) / Roll Lockout
+            [9]  = {0.75, 0.02356, 0.063, 0.13467, 0.84451, 0.069, 6.26, 0.460}, -- Transonic Drag Divergence (M_DD)
+            [10] = {0.85, 0.02356, 0.042, 0.21231, 3.37803, 0.026, 5.08, 0.259}, -- Terminal Structural Shock / Safety Limit
         }, -- end of table_data
     }, -- end of aerodynamics
 
@@ -406,7 +406,9 @@ SFM_Data = {
         Nu_0                  = 1.20, -- Propeller static thrust coefficient at V=0
         Nu_1                  = 0.89, -- Propeller advance ratio (J) decay coefficient
         Nu_2                  = 0.0009, -- Helical tip Mach shock loss coefficient
-        N_indic_0             = 1320000, -- [W] Indicated thermodynamic power
+        -- AI-CAL 2026-11-28: ajuste SOLO para la IA (calibrado en DCS). Originales: N_indic_0 = 1320000; columna Cx0 x0.65; potencia x0.38
+        -- AI-TKO 2026-11-28: prioridad despegue: 55 % de la potencia original 1320000 (antes 501600)
+        N_indic_0             = 726000, -- [W] Indicated thermodynamic power
         N_fr_0                = 0.040, -- Static mechanical friction mean effective pressure
         N_fr_1                = 0.001, -- Viscous friction decay with piston speed
         P_oil                 = 495438, -- [Pa] Engine oil operating pressure

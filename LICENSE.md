@@ -40,6 +40,10 @@ Original 3D Model Creators & Contributors:
 - Thomas Beerens: 3D Base Models & Fleet Assets (CC BY / CC BY-SA)
 - Markindel: 3D Aviation & Naval Assets (CC BY / Freeware)
 - Helijah: 3D Aircraft Models (CC BY / CC BY-SA)
+- Emmanuel BARANGER (Helijah): AT-6 Texan 3D model, from his FlightGear aircraft,
+  GNU General Public License v2 - converted and reworked for DCS. This model is
+  distributed under the GPL v2 (see Doc/COPYING_GPLv2_AT6.txt inside the mod),
+  not under the Creative Commons terms below.
 - Groovie: Liveries, weathering, and texture passes
 - manilov.ap: A6M3 base model "A6m3", https://skfb.ly/YKWP (CC BY 4.0,
   http://creativecommons.org/licenses/by/4.0/) - reworked for DCS
