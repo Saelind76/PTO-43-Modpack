@@ -1,0 +1,6 @@
+model={
+	lods={
+		{"yokosukad4y2.edm",100000.0};
+	};
+	collision_shell="yokosukad4y2_collision.edm";
+}

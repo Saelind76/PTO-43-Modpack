@@ -74,8 +74,8 @@ safe_declare_weapon({
     j              = 0.0,
     l              = 0.0,
     charTime       = 0,
-    cx             = {0.5, 1.27, 0.70, 0.200, 2.30},
-    k1             = 2.2e-08,
+    cx             = {0.5, 0.61, 0.8, 0.17, 2.0},  -- SFM v2.6: arrastre de la .50 de ED (antes 1.27: las balas se quedaban cortas)
+    k1             = 1.4e-08,
     tracer_off     = -1,
     tracer_on      = tracer_on_time,
     scale_tracer   = 1,
@@ -101,8 +101,8 @@ safe_declare_weapon({
     j              = 0.0,
     l              = 0.0,
     charTime       = 0,
-    cx             = {0.5, 1.27, 0.70, 0.200, 2.30},
-    k1             = 2.2e-08,
+    cx             = {0.5, 0.61, 0.8, 0.17, 2.0},  -- SFM v2.6: arrastre de la .50 de ED (antes 1.27: las balas se quedaban cortas)
+    k1             = 1.4e-08,
     tracer_off     = 3.5,
     tracer_on      = tracer_on_time,
     scale_tracer   = 1.2,
@@ -209,9 +209,9 @@ f4f_1942 = {
     length                   = 8.76,
     height                   = 3.33,
 
-    V_max_sea_level          = 124.4,
-    V_max_h                  = 143.1,
-    V_max_altitude           = 143.1,
+    V_max_sea_level          = 250,
+    V_max_h                  = 212,
+    V_max_altitude           = 212,
     V_opt                    = 80.9,
     V_take_off               = 48.7,
     V_land                   = 52.7,
@@ -279,18 +279,27 @@ f4f_1942 = {
     },
 
     mechanimations = {
+        -- SFM v2.6 / BETA 1.3: cupula y abandono como en ED (P-51D / F4U-1D). Sin Door0, al haber tabla
+        -- mechanimations (por las alas plegables) DCS no tiene secuencia de "Bailout" y el piloto no salta.
+        Door0 = {
+            {Transition = {"Close", "Open"}, Sequence = {{C = {{"Arg", 38, "to", 0.9, "in", 3.0}}}}, Flags = {"Reversible"}},
+            {Transition = {"Open", "Close"}, Sequence = {{C = {{"Arg", 38, "to", 0.0, "in", 3.0}}}}, Flags = {"Reversible", "StepsBackwards"}},
+            {Transition = {"Any", "Bailout"}, Sequence = {{C = {{"TearCanopy", 0}}}}},
+            {Transition = {"Any", "Ditch"}, Sequence = {{C = {{"Arg", 38, "to", 0.9, "in", 1.0}}}}, Flags = {"Reversible"}},
+        },
         FoldableWings = {
             {Transition = {"Retract", "Extend"}, Sequence = {{C = {{"Arg", 8, "to", 0.0, "in", 5.0}}}}, Flags = {"Reversible"}},
             {Transition = {"Extend", "Retract"}, Sequence = {{C = {{"Arg", 8, "to", 1.0, "in", 15.0}}}}, Flags = {"Reversible", "StepsBackwards"}},
         },
     },
     
+    crew_size    = 1,
     crew_members = {
         [1] = {
-            drop_canopy_name     = "f4f_1942_Canopy",
+            drop_canopy_name     = "F6F5_Canopy",            -- antes "f4f_1942_Canopy": ese EDM no existe
             ejection_seat_name   = 0,
-            pilot_name           = "F4U-1D_Pilot",
-            drop_parachute_name  = "F4U-1D_Pilot_Parachute",
+            pilot_name           = "pilot_p51",              -- como P-39 y SBD (saltan bien)
+            drop_parachute_name  = "pilot_p51_parachute",
             pos                  = {-1.85, 0.80, 0.00},
             canopy_arg           = 38, 
             pilot_body_arg       = 50,
@@ -453,16 +462,16 @@ SFM_Data = {
 
         table_data = {
             --      M     Cx0      Cya      B       B4     Omxmax  Aldop  Cymax
-            [1]  = {0.00, 0.01309, 0.069, 0.08323, 0.27039, 0.050, 12.15, 1.027}, -- Static / Taxi
-            [2]  = {0.08, 0.01309, 0.070, 0.08377, 0.18927, 0.348, 14.80, 1.205}, --Clean Stall Speed (Vs) / Deep Dogfight
-            [3]  = {0.15, 0.01278, 0.070, 0.08515, 0.16223, 0.746, 16.40, 1.315}, -- Zoom Climb Threshold / Final Approach
-            [4]  = {0.24, 0.01242, 0.071, 0.08832, 0.09464, 1.094, 16.40, 1.370}, -- Corner Speed / Optimal Sustained Turn
-            [5]  = {0.34, 0.01211, 0.074, 0.09411, 0.07030, 1.244, 16.40, 1.342}, -- High Energy Combat / Peak Roll Rate
-            [6]  = {0.44, 0.01190, 0.077, 0.10322, 0.05408, 0.870, 14.63, 1.164}, -- Max Level Speed (Vmax) / Fast Cruise
-            [7]  = {0.55, 0.01190, 0.078, 0.11933, 0.10815, 0.451, 10.97, 0.890}, -- Dive Entry (Vne) / Heavy Control Stiffening
-            [8]  = {0.65, 0.01204, 0.074, 0.14413, 0.27039, 0.233, 8.51, 0.658}, -- Wave Drag Onset (M_CR) / Roll Lockout
-            [9]  = {0.75, 0.01821, 0.057, 0.19025, 1.08155, 0.124, 7.26, 0.438}, -- Transonic Drag Divergence (M_DD)
-            [10] = {0.85, 0.05514, 0.038, 0.29994, 4.32619, 0.047, 6.04, 0.247}, -- Terminal Structural Shock / Safety Limit
+            [1]  = {0.00, 0.02391, 0.069, 0.08323, 0.27039, 0.050, 12.15, 1.027}, -- Static / Taxi
+            [2]  = {0.08, 0.02391, 0.070, 0.08377, 0.18927, 0.348, 14.80, 1.205}, --Clean Stall Speed (Vs) / Deep Dogfight
+            [3]  = {0.15, 0.02334, 0.070, 0.08515, 0.16223, 0.746, 16.40, 1.315}, -- Zoom Climb Threshold / Final Approach
+            [4]  = {0.24, 0.02269, 0.071, 0.08832, 0.09464, 1.094, 16.40, 1.370}, -- Corner Speed / Optimal Sustained Turn
+            [5]  = {0.34, 0.02211, 0.074, 0.09411, 0.07030, 1.244, 16.40, 1.342}, -- High Energy Combat / Peak Roll Rate
+            [6]  = {0.44, 0.02174, 0.077, 0.10322, 0.05408, 0.870, 14.63, 1.164}, -- Max Level Speed (Vmax) / Fast Cruise
+            [7]  = {0.55, 0.02174, 0.078, 0.11933, 0.10815, 0.451, 10.97, 0.890}, -- Dive Entry (Vne) / Heavy Control Stiffening
+            [8]  = {0.65, 0.02198, 0.074, 0.14413, 0.27039, 0.233, 8.51, 0.658}, -- Wave Drag Onset (M_CR) / Roll Lockout
+            [9]  = {0.75, 0.03326, 0.057, 0.19025, 1.08155, 0.124, 7.26, 0.438}, -- Transonic Drag Divergence (M_DD)
+            [10] = {0.85, 0.10068, 0.038, 0.29994, 4.32619, 0.047, 6.04, 0.247}, -- Terminal Structural Shock / Safety Limit
         }, -- end of table_data
     }, -- end of aerodynamics
 
@@ -496,9 +505,9 @@ SFM_Data = {
         k_boost               = 1.40, -- Supercharger boost stage multiplier
         k_cfug                = 0.0015, -- Centrifugal compressor pressure rise factor
         k_vel                 = 0.013, -- Intake ram air recovery factor
-        k_adiab_1             = 0.0379, -- Supercharger Stage 1 charge heating coefficient
-        k_adiab_2             = 0.0379, -- Supercharger Stage 2 charge heating coefficient
-        k_after_cool          = 0.350, -- Engine intercooling booster efficiency
+        k_adiab_1             = 0.037923, -- Supercharger Stage 1 charge heating coefficient
+        k_adiab_2             = 0.0562, -- Supercharger Stage 2 charge heating coefficient
+        k_after_cool          = 0.54, -- Engine intercooling booster efficiency
         MAX_Manifold_P_1      = 125000, -- [Pa] Max continuous/METO manifold pressure
         MAX_Manifold_P_2      = 162546, -- [Pa] Military dry takeoff manifold pressure
         MAX_Manifold_P_3      = 162546, -- [Pa] WEP wet emergency manifold pressure
@@ -526,13 +535,13 @@ SFM_Data = {
 
         -- Cooling, Friction & Governor Dynamics
         dcx_eng               = 0.020, -- Engine cooling and momentum intake drag
-        Nu_0                  = 1.20, -- Propeller static thrust coefficient at V=0
+        Nu_0                  = 1.2, -- Propeller static thrust coefficient at V=0
         Nu_1                  = 0.87, -- Propeller advance ratio (J) decay coefficient
         Nu_2                  = 0.0010, -- Helical tip Mach shock loss coefficient
-        -- AI-CAL 2026-11-27: ajuste SOLO para la IA (calibrado en DCS). Originales: N_indic_0 = 890000; columna Cx0 x0.46; potencia x0.630
-        N_indic_0             = 560700, -- [W] Indicated thermodynamic power
-        N_fr_0                = 0.040, -- Static mechanical friction mean effective pressure
-        N_fr_1                = 0.001, -- Viscous friction decay with piston speed
+        -- SFM v2.6 2026-12-02: sustituye la calibracion AI-CAL anterior (recortes de potencia y Cx0). Ver claude/sfm-ia-auditoria-estilo-ed.md
+        N_indic_0             = 638901, -- SFM v2.6 2026-12-02: P 1194 CV x 21,536 / 30 L (antes recorte de IA)
+        N_fr_0                = 0.0450, -- SFM v2.6: ED x N/1023040
+        N_fr_1                = 0.0125, -- SFM v2.6: ED x N/1023040
         P_oil                 = 495438, -- [Pa] Engine oil operating pressure
         k_oil                 = 0.00004, -- Oil viscosity shearing resistance
         k_piston              = 3000, -- IMEP piston velocity scaler

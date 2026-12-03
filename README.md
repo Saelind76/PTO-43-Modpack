@@ -13,7 +13,7 @@ Install instructions are on the release page. Changes: [CHANGELOG.md](CHANGELOG.
 
 ### Aircraft
 - **United States:** Grumman F4F Wildcat, Grumman F6F Hellcat, Douglas SBD Dauntless, Bell P-39N Airacobra, North American AT-6D Texan
-- **Japan:** [Mitsubishi A6M3 Model 32 Hamp](docs/JAP/Aircraft/A6M3_Zero_Hamp/info.md), [Nakajima Ki-43-II Hayabusa (Oscar)](docs/JAP/Aircraft/Ki-43_Hayabusa/info.md), [Kawasaki Ki-61 Hien (Tony)](docs/JAP/Aircraft/Ki-61_Hien/info.md), Kawasaki Ki-45 KAIc Toryu, Nakajima B6N Jill, Mitsubishi G4M2 Betty, [Nakajima Ki-44 Shoki (Tojo)](docs/JAP/Aircraft/Ki-44_Shoki/info.md)
+- **Japan:** [Mitsubishi A6M3 Model 32 Hamp](docs/JAP/Aircraft/A6M3_Zero_Hamp/info.md), [Nakajima Ki-43-II Hayabusa (Oscar)](docs/JAP/Aircraft/Ki-43_Hayabusa/info.md), [Kawasaki Ki-61 Hien (Tony)](docs/JAP/Aircraft/Ki-61_Hien/info.md), Kawasaki Ki-45 KAIc Toryu, Nakajima B6N Jill, Mitsubishi G4M2 Betty, [Nakajima Ki-44 Shoki (Tojo)](docs/JAP/Aircraft/Ki-44_Shoki/info.md), Yokosuka D4Y2 Suisei (Judy) *(BETA 1.3)*
 
 ### Naval
 - **United States:** CVL Independence, CA Baltimore, CL Cleveland class (incl. Montpelier), DD Cassin Young, T2 Cimarron oiler, Dale tanker
@@ -23,7 +23,7 @@ Install instructions are on the release page. Changes: [CHANGELOG.md](CHANGELOG.
 
 ### Aircraft
 - **United States:** Curtiss P-40M Warhawk, Vought F4U-1, Lockheed P-38G Lightning II, Grumman TBF-1 Avenger, North American B-25C/D Mitchell, Consolidated PBY-5 Catalina
-- **Japan:** Nakajima B5N2 Kate, Aichi D3A2 Val, Mitsubishi Ki-21-II Sally, Yokosuka D4Y Judy, Kawanishi H8K2 Emily
+- **Japan:** Nakajima B5N2 Kate, Aichi D3A2 Val, Mitsubishi Ki-21-II Sally, Kawanishi H8K2 Emily
 
 ### Naval
 - **United States:** CV Saratoga, BB Massachusetts, BB Alabama, submarines
@@ -35,6 +35,7 @@ Install instructions are on the release page. Changes: [CHANGELOG.md](CHANGELOG.
 ## For developers
 - [`src/`](src/) — Lua sources of the mod
 - [How to ship a hotfix](docs/HOTFIX.md)
+- [AI flight model (SFM v2.6)](docs/sfm/README.md) — rules, test results and the SFM Master Suite sheet
 
 ## License
 

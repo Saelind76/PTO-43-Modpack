@@ -184,9 +184,9 @@ AT6_Texan = {
     height                  = 3.36, -- [m] Ground parked height
 
     -- Flight Test & AI Operational Airspeeds (TAS / CAS)
-    V_max_sea_level         = 87.5, -- [m/s] Maximum level speed at sea level (TAS)
-    V_max_h                 = 93.1, -- [m/s] Maximum level speed at critical supercharger altitude (TAS)
-    V_max_altitude          = 93.1, -- [m/s] Backward compatibility alias for V_max_h
+    V_max_sea_level         = 250, -- [m/s] Maximum level speed at sea level (TAS)
+    V_max_h                 = 212, -- [m/s] Maximum level speed at critical supercharger altitude (TAS)
+    V_max_altitude          = 212, -- [m/s] Backward compatibility alias for V_max_h
     V_opt                   = 56.9, -- [m/s] Optimal cruise speed (0.65 * V_max_sea_level)
     V_take_off              = 38.0, -- [m/s] Takeoff rotation airspeed
     V_land                  = 41.2, -- [m/s] Landing approach airspeed
@@ -255,7 +255,7 @@ AT6_Texan = {
 
     crew_members = {
         [1] = {
-            drop_canopy_name     = 0,
+            drop_canopy_name     = "F6F5_Canopy",
             ejection_seat_name   = 0,
             pilot_name           = "pilot_p51",
             drop_parachute_name  = "pilot_p51_parachute",
@@ -466,9 +466,9 @@ AT6_Texan = {
             k_boost               = 1.15, -- Supercharger boost stage multiplier
             k_cfug                = 0.0015, -- Centrifugal compressor pressure rise factor
             k_vel                 = 0.011, -- Intake ram air recovery factor
-            k_adiab_1             = 0.0379, -- Supercharger Stage 1 charge heating coefficient
-            k_adiab_2             = 0.0379, -- Supercharger Stage 2 charge heating coefficient
-            k_after_cool          = 0.000, -- Engine intercooling booster efficiency
+            k_adiab_1             = 0.019, -- Supercharger Stage 1 charge heating coefficient
+            k_adiab_2             = 0.042, -- Supercharger Stage 2 charge heating coefficient
+            k_after_cool          = 0, -- Engine intercooling booster efficiency
             MAX_Manifold_P_1      = 101600, -- [Pa] Max continuous/METO manifold pressure
             MAX_Manifold_P_2      = 121900, -- [Pa] Military dry takeoff manifold pressure
             MAX_Manifold_P_3      = 121900, -- [Pa] WEP wet emergency manifold pressure
@@ -496,12 +496,12 @@ AT6_Texan = {
 
             -- Cooling, Friction & Governor Dynamics
             dcx_eng               = 0.017, -- Engine cooling and momentum intake drag
-            Nu_0                  = 1.20, -- Propeller static thrust coefficient at V=0
+            Nu_0                  = 1.2, -- Propeller static thrust coefficient at V=0
             Nu_1                  = 0.86, -- Propeller advance ratio (J) decay coefficient
             Nu_2                  = 0.0010, -- Helical tip Mach shock loss coefficient
-            N_indic_0             = 450000, -- [W] Indicated thermodynamic power
-            N_fr_0                = 0.040, -- Static mechanical friction mean effective pressure
-            N_fr_1                = 0.001, -- Viscous friction decay with piston speed
+            N_indic_0             = 440109, -- SFM v2.6 2026-12-02: P 603 CV x 21,536 / 22.02 L (antes recorte de IA)
+            N_fr_0                = 0.0310, -- SFM v2.6: ED x N/1023040
+            N_fr_1                = 0.0086, -- SFM v2.6: ED x N/1023040
             P_oil                 = 495438, -- [Pa] Engine oil operating pressure
             k_oil                 = 0.00004, -- Oil viscosity shearing resistance
             k_piston              = 3000, -- IMEP piston velocity scaler

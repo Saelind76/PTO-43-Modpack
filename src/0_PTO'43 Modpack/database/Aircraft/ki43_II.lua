@@ -27,8 +27,8 @@ declare_weapon({
     life_time   = 5.5,
     caliber     = 12.7,
     s = 0.0, j = 0.0, l = 0.0, charTime = 0,
-    cx          = {0.5, 1.27, 0.70, 0.200, 2.30},
-    k1          = 2.2e-08,
+    cx          = {0.5, 0.61, 0.8, 0.17, 2.0},  -- SFM v2.6: arrastre de la .50 de ED (antes 1.27: las balas se quedaban cortas)
+    k1          = 1.4e-08,
     tracer_off  = 3.0,
     tracer_on   = tracer_on_time,
     scale_tracer = 1.0,
@@ -131,8 +131,8 @@ ki43_Kamikaze = {
 	V_opt						= 82.2,
 	V_take_off					= 44.7,
 	V_land						= 48.4,
-	V_max_sea_level				= 126.4, -- [m/s]
-	V_max_h						= 147.2, -- [m/s] 511 km/h at 4,000 m
+	V_max_sea_level				= 250, -- [m/s]
+	V_max_h						= 212, -- [m/s] 511 km/h at 4,000 m
 	Vy_max						= 17.0,
 	Mach_max					= 0.71,
 	Ny_min						= -3.5,
@@ -156,7 +156,7 @@ ki43_Kamikaze = {
 	length						= 8.92,
 	height						= 3.39,
 	wing_type                   = 0,	-- SFM Master Suite v2.45
-	V_max_altitude              = 147.2,	-- SFM Master Suite v2.45
+	V_max_altitude              = 212,	-- SFM Master Suite v2.45
 	wing_root_chord             = 2.30,	-- SFM Master Suite v2.45
 	wing_tip_chord              = 1.50,	-- SFM Master Suite v2.45
 	wing_sweep                  = 0.0,	-- SFM Master Suite v2.45
@@ -200,9 +200,9 @@ ki43_Kamikaze = {
 	{
 		[1] = 
 		{
-			pilot_name		  	= 56,
+			pilot_name		  	= "pilot_bf109",
 			ejection_seat_name	= 0,
-			drop_canopy_name	= 0,
+			drop_canopy_name	= "F6F5_Canopy", canopy_pos = {0, 0, 0},
 			pos		   			= {-0.64, 0.09, 0.0},	-- new EDM (was -1.46, -0.045, 0.0)
 		},
 	},
@@ -316,16 +316,16 @@ SFM_Data = {
 
         table_data = {
             --      M     Cx0      Cya      B       B4     Omxmax  Aldop  Cymax
-            [1]  = {0.00, 0.01536, 0.069, 0.08408, 0.27039, 0.054, 11.16, 1.023}, -- Static / Taxi
-            [2]  = {0.08, 0.01536, 0.069, 0.08462, 0.18927, 0.381, 13.81, 1.200}, --Clean Stall Speed (Vs) / Deep Dogfight
-            [3]  = {0.15, 0.01499, 0.070, 0.08602, 0.16223, 0.817, 15.43, 1.309}, -- Zoom Climb Threshold / Final Approach
-            [4]  = {0.24, 0.01458, 0.071, 0.08922, 0.09464, 1.198, 16.20, 1.364}, -- Corner Speed / Optimal Sustained Turn
-            [5]  = {0.34, 0.01420, 0.073, 0.09507, 0.07030, 1.362, 15.86, 1.337}, -- High Energy Combat / Peak Roll Rate
-            [6]  = {0.44, 0.01396, 0.077, 0.10427, 0.05408, 0.899, 13.63, 1.159}, -- Max Level Speed (Vmax) / Fast Cruise
-            [7]  = {0.55, 0.01396, 0.078, 0.12055, 0.10815, 0.378, 9.94, 0.887}, -- Dive Entry (Vne) / Heavy Control Stiffening
-            [8]  = {0.65, 0.01404, 0.073, 0.14559, 0.27039, 0.153, 7.51, 0.655}, -- Wave Drag Onset (M_CR) / Roll Lockout
-            [9]  = {0.75, 0.01979, 0.057, 0.19218, 1.08155, 0.082, 6.27, 0.436}, -- Transonic Drag Divergence (M_DD)
-            [10] = {0.85, 0.05812, 0.038, 0.30299, 4.32619, 0.031, 5.04, 0.246}, -- Terminal Structural Shock / Safety Limit
+            [1]  = {0.00, 0.02792, 0.069, 0.08408, 0.27039, 0.054, 11.16, 1.023}, -- Static / Taxi
+            [2]  = {0.08, 0.02792, 0.069, 0.08462, 0.18927, 0.381, 13.81, 1.200}, --Clean Stall Speed (Vs) / Deep Dogfight
+            [3]  = {0.15, 0.02726, 0.070, 0.08602, 0.16223, 0.817, 15.43, 1.309}, -- Zoom Climb Threshold / Final Approach
+            [4]  = {0.24, 0.02650, 0.071, 0.08922, 0.09464, 1.198, 16.20, 1.364}, -- Corner Speed / Optimal Sustained Turn
+            [5]  = {0.34, 0.02581, 0.073, 0.09507, 0.07030, 1.362, 15.86, 1.337}, -- High Energy Combat / Peak Roll Rate
+            [6]  = {0.44, 0.02538, 0.077, 0.10427, 0.05408, 0.899, 13.63, 1.159}, -- Max Level Speed (Vmax) / Fast Cruise
+            [7]  = {0.55, 0.02538, 0.078, 0.12055, 0.10815, 0.378, 9.94, 0.887}, -- Dive Entry (Vne) / Heavy Control Stiffening
+            [8]  = {0.65, 0.02552, 0.073, 0.14559, 0.27039, 0.153, 7.51, 0.655}, -- Wave Drag Onset (M_CR) / Roll Lockout
+            [9]  = {0.75, 0.03598, 0.057, 0.19218, 1.08155, 0.082, 6.27, 0.436}, -- Transonic Drag Divergence (M_DD)
+            [10] = {0.85, 0.10567, 0.038, 0.30299, 4.32619, 0.031, 5.04, 0.246}, -- Terminal Structural Shock / Safety Limit
         }, -- end of table_data
     }, -- end of aerodynamics
 
@@ -359,9 +359,9 @@ SFM_Data = {
         k_boost               = 1.35, -- Supercharger boost stage multiplier
         k_cfug                = 0.0015, -- Centrifugal compressor pressure rise factor
         k_vel                 = 0.014, -- Intake ram air recovery factor
-        k_adiab_1             = 0.0379, -- Supercharger Stage 1 charge heating coefficient
-        k_adiab_2             = 0.0562, -- Supercharger Stage 2 charge heating coefficient
-        k_after_cool          = 0.350, -- Engine intercooling booster efficiency
+        k_adiab_1             = 0.023, -- Supercharger Stage 1 charge heating coefficient
+        k_adiab_2             = 0.045, -- Supercharger Stage 2 charge heating coefficient
+        k_after_cool          = 0, -- Engine intercooling booster efficiency
         MAX_Manifold_P_1      = 125000, -- [Pa] Max continuous/METO manifold pressure
         MAX_Manifold_P_2      = 141325, -- [Pa] Military dry takeoff manifold pressure
         MAX_Manifold_P_3      = 141325, -- [Pa] WEP wet emergency manifold pressure
@@ -389,13 +389,13 @@ SFM_Data = {
 
         -- Cooling, Friction & Governor Dynamics
         dcx_eng               = 0.020, -- Engine cooling and momentum intake drag
-        Nu_0                  = 1.20, -- Propeller static thrust coefficient at V=0
+        Nu_0                  = 1.2, -- Propeller static thrust coefficient at V=0
         Nu_1                  = 0.88, -- Propeller advance ratio (J) decay coefficient
         Nu_2                  = 0.0010, -- Helical tip Mach shock loss coefficient
-        -- AI-CAL 2026-11-27: ajuste SOLO para la IA (calibrado en DCS). Originales: N_indic_0 = 850000; columna Cx0 x0.55; potencia x0.720
-        N_indic_0             = 612000, -- [W] Indicated thermodynamic power
-        N_fr_0                = 0.040, -- Static mechanical friction mean effective pressure
-        N_fr_1                = 0.001, -- Viscous friction decay with piston speed
+        -- SFM v2.6 2026-12-02: sustituye la calibracion AI-CAL anterior (recortes de potencia y Cx0). Ver claude/sfm-ia-auditoria-estilo-ed.md
+        N_indic_0             = 656115, -- SFM v2.6 2026-12-02: P 1140 CV x 21,536 / 27.9 L (antes recorte de IA)
+        N_fr_0                = 0.0462, -- SFM v2.6: ED x N/1023040
+        N_fr_1                = 0.0128, -- SFM v2.6: ED x N/1023040
         P_oil                 = 495438, -- [Pa] Engine oil operating pressure
         k_oil                 = 0.00004, -- Oil viscosity shearing resistance
         k_piston              = 3000, -- IMEP piston velocity scaler

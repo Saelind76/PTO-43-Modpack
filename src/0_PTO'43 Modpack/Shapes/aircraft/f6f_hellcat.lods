@@ -1,0 +1,6 @@
+model = {
+	lods = {
+		{"f6f_hellcat.edm", 15000.0},
+	};
+	collision_shell = "f6f_hellcat_collision.edm";
+}

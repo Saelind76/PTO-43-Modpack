@@ -3,9 +3,32 @@
 All notable changes to the modpack. Newest version first.
 From 1.1 on, releases are full packages. Older hotfixes are cumulative on top of **1.0 BETA**.
 
-## [Unreleased]
+## [Unreleased] — BETA 1.3 (in progress)
 
-_Nothing yet._
+### AI flight model: SFM v2.6 *(tested in DCS)*
+- The per-aircraft AI power and drag cuts of 1.2 are gone. Every aircraft now uses its **real engine power**, scaled like the Merlin of ED's P-51D: `N_indic_0 = real power [W] × 21.536 / displacement [L]`.
+- Supercharger settings follow ED's patterns: single-stage, two-stage / high altitude, or low-altitude single-stage.
+- Friction losses scale with engine power (with ED's values, low-power engines lost up to 10 %).
+- AI speed caps raised to ED's values (`V_max_sea_level` 250, `V_max_h` 212 m/s), so they no longer clip the AI.
+- Drag trims measured in flight: Ki-44 ×1.16, Ki-61 ×1.20, Ki-45 ×1.22, B6N2 ×1.17, F4F and F6F ×0.84.
+- SBD and B6N2: induced drag was 3.7 times too high; fixed. SBD now uses its real engine (R-1820-60, 1200 hp).
+- Result in the DCS test (AI Ace, combat weight): **13 of 14 aircraft within 5 % of their historical speed**, at low level and at critical altitude. Details: [docs/sfm](docs/sfm/README.md).
+
+### Aircraft
+- **F6F Hellcat:** replaced by the Hellcat V3.0 model (`f6f_hellcat`) with three liveries. The old `F6F5` entry is no longer loaded.
+- **D4Y2 Suisei (Judy):** back in the modpack, with three liveries. Fixed "Corrupt damage model" (damage parts missing in the lua).
+- **F4F and F6F:** pilots now bail out (the canopy and bailout sequence were missing).
+- **SBD:** four new liveries.
+
+### Weapons
+- **12.7 mm (.50 cal and Ho-103):** the bullets had twice the drag of ED's .50 and fell short. They now use ED's drag. Hit rates in the test: F6F 24 %, Ki-43 26 %, F4F 13 % (ED P-51D: 11 %).
+
+### Known issues
+- **P-39:** 10 % slow at altitude.
+- **AI climb** is 13–60 % faster than the historical figures (ED's own P-51D AI is about 30 % faster too).
+- **F6F:** in equal-start dogfights it does not open fire on the Ki-43. Under investigation.
+- **.50 cal:** slow to shoot down a T-6 (F4F: 34 hits without a kill in 3 passes).
+- Ki-45 bailout not checked yet.
 
 ## [1.2-beta] — 2026-11-28
 
@@ -43,7 +66,9 @@ Full package. It replaces all earlier versions.
 - Landings and combat balance have not been validated with the new AI values.
 - The Ki-61 has not been re-measured in flight since its flap change.
 - G4M2 internal damage without the X-ray model has not been checked.
-- Carried over from earlier versions, not rechecked: G4M2 propellers look poor; A6M3 guns have no convergence set and may show no muzzle flash; A6M3 and Ki-45 wing bomb positions may need adjustment; USS Independence AA fire and Cleveland railings are unconfirmed.
+- **G4M2:** liveries do not work.
+- **USS Cleveland and USS Montpelier:** railings are misplaced (offset from the hull).
+- Carried over from earlier versions, not rechecked: G4M2 propellers look poor; A6M3 guns have no convergence set and may show no muzzle flash; A6M3 and Ki-45 wing bomb positions may need adjustment; USS Independence AA fire is unconfirmed.
 
 ## [1.1-beta] — 2026-11-27
 

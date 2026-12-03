@@ -102,8 +102,8 @@ safe_declare_weapon({
     j               = 0.0,
     l               = 0.0,
     charTime        = 0,
-    cx              = {0.5, 1.27, 0.70, 0.200, 2.30},
-    k1              = 2.2e-08,
+    cx              = {0.5, 0.61, 0.8, 0.17, 2.0},  -- SFM v2.6: arrastre de la .50 de ED (antes 1.27: las balas se quedaban cortas)
+    k1              = 1.4e-08,
     tracer_off      = -1,
     tracer_on       = tracer_on_time,
     cartridge       = 0,
@@ -211,8 +211,8 @@ safe_declare_weapon({
     j               = 0.0,
     l               = 0.0,
     charTime        = 0,
-    cx              = {0.5, 1.27, 0.70, 0.200, 2.30},
-    k1              = 2.2e-08,
+    cx              = {0.5, 0.61, 0.8, 0.17, 2.0},  -- SFM v2.6: arrastre de la .50 de ED (antes 1.27: las balas se quedaban cortas)
+    k1              = 1.4e-08,
     tracer_off      = 3.0,
     tracer_on       = tracer_on_time,
     cartridge       = 0,

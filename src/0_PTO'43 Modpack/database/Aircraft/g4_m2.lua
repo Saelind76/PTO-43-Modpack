@@ -56,8 +56,8 @@ g4_m2 =  {
 	Picture 			= "g4_m2.png",
 	Rate 				= 40, -- RewardPoint in Multiplayer
 	Shape 				= "g4_m2",
-	-- AI-CAL 2026-11-28: XRayShape desactivado; con el, la IA pierde los motores a los ~134 s de vuelo a fondo.
-	-- XRayShape           = "g4_m2_X-Ray",
+	-- XRAY-FIX 2026-11-28: con XRayShape el motor debe ser type = "Radial" (ver SFM_Data.engine); con "Piston" la IA perdia los motores.
+	XRayShape           = "g4_m2_X-Ray",
 	
 	shape_table_data 	= 
 	{
@@ -127,9 +127,9 @@ length                  = 19.63, -- [m] Overall fuselage length
 height                  = 7.46, -- [m] Ground parked height
 
 -- Flight Test & AI Operational Airspeeds (TAS / CAS)
-V_max_sea_level         = 105.6, -- [m/s] Maximum level speed at sea level (TAS)
-V_max_h                 = 121.4, -- [m/s] Maximum level speed at critical supercharger altitude (TAS)
-V_max_altitude          = 121.4, -- [m/s] Backward compatibility alias for V_max_h
+V_max_sea_level         = 250, -- [m/s] Maximum level speed at sea level (TAS)
+V_max_h                 = 212, -- [m/s] Maximum level speed at critical supercharger altitude (TAS)
+V_max_altitude          = 212, -- [m/s] Backward compatibility alias for V_max_h
 V_opt                   = 68.6, -- [m/s] Optimal cruise speed (1.30 * V_stall_clean)
 V_take_off              = 50.7, -- [m/s] Takeoff rotation airspeed
 V_land                  = 54.9, -- [m/s] Landing approach airspeed
@@ -182,13 +182,13 @@ tand_gear_max           = 0.577, -- Gear suspension deflection parameter
     crew_size = 7,
     crew_members = {
         -- role is required: AI defensive guns are manned by crew with role = "gunner" (as in B6N / SBD / ED B-17G)
-        [1] = { pilot_name = 56, ejection_seat_name = 0, drop_canopy_name = 0, drop_parachute_name = "pilot_raf_parachute", pos = { 3.50, 0.45, -0.35}, role = "pilot",          role_display_name = _("Pilot") },
-        [2] = { pilot_name = 56, ejection_seat_name = 0, drop_canopy_name = 0, drop_parachute_name = "pilot_raf_parachute", pos = { 3.50, 0.45,  0.35}, role = "copilot",        role_display_name = _("Co-Pilot") },
-        [3] = { pilot_name = 56, ejection_seat_name = 0, drop_canopy_name = 0, drop_parachute_name = "pilot_raf_parachute", pos = { 6.00, 0.00,  0.00}, role = "navigator",      role_display_name = _("Bombardier / Nose Gunner") },
-        [4] = { pilot_name = 56, ejection_seat_name = 0, drop_canopy_name = 0, drop_parachute_name = "pilot_raf_parachute", pos = { 1.50, 0.00,  0.00}, role = "flight_officer", role_display_name = _("Radio Operator") },
-        [5] = { pilot_name = 56, ejection_seat_name = 0, drop_canopy_name = 0, drop_parachute_name = "pilot_raf_parachute", pos = {-2.50, 0.50,  0.00}, role = "gunner",         role_display_name = _("Dorsal Gunner") },
-        [6] = { pilot_name = 56, ejection_seat_name = 0, drop_canopy_name = 0, drop_parachute_name = "pilot_raf_parachute", pos = {-3.50, 0.00,  0.00}, role = "gunner",         role_display_name = _("Waist Gunner") },
-        [7] = { pilot_name = 56, ejection_seat_name = 0, drop_canopy_name = 0, drop_parachute_name = "pilot_raf_parachute", pos = {-8.50, 0.20,  0.00}, role = "gunner",         role_display_name = _("Tail Gunner") },
+        [1] = { pilot_name = "pilot_bf109", ejection_seat_name = 0, drop_canopy_name = "F6F5_Canopy", canopy_pos = {0, 0, 0},drop_parachute_name = "pilot_bf109_parachute", pos = { 3.50, 0.45, -0.35}, role = "pilot",          role_display_name = _("Pilot") },
+        [2] = { pilot_name = "pilot_bf109", ejection_seat_name = 0, drop_canopy_name = 0, drop_parachute_name = "pilot_bf109_parachute", pos = { 3.50, 0.45,  0.35}, role = "copilot",        role_display_name = _("Co-Pilot") },
+        [3] = { pilot_name = "pilot_bf109", ejection_seat_name = 0, drop_canopy_name = 0, drop_parachute_name = "pilot_bf109_parachute", pos = { 6.00, 0.00,  0.00}, role = "navigator",      role_display_name = _("Bombardier / Nose Gunner") },
+        [4] = { pilot_name = "pilot_bf109", ejection_seat_name = 0, drop_canopy_name = 0, drop_parachute_name = "pilot_bf109_parachute", pos = { 1.50, 0.00,  0.00}, role = "flight_officer", role_display_name = _("Radio Operator") },
+        [5] = { pilot_name = "pilot_bf109", ejection_seat_name = 0, drop_canopy_name = 0, drop_parachute_name = "pilot_bf109_parachute", pos = {-2.50, 0.50,  0.00}, role = "gunner",         role_display_name = _("Dorsal Gunner") },
+        [6] = { pilot_name = "pilot_bf109", ejection_seat_name = 0, drop_canopy_name = 0, drop_parachute_name = "pilot_bf109_parachute", pos = {-3.50, 0.00,  0.00}, role = "gunner",         role_display_name = _("Waist Gunner") },
+        [7] = { pilot_name = "pilot_bf109", ejection_seat_name = 0, drop_canopy_name = 0, drop_parachute_name = "pilot_bf109_parachute", pos = {-8.50, 0.20,  0.00}, role = "gunner",         role_display_name = _("Tail Gunner") },
     },
 
     fires_pos = {
@@ -330,16 +330,16 @@ SFM_Data = {
 
         table_data = {
             --      M     Cx0      Cya      B       B4     Omxmax  Aldop  Cymax
-            [1]  = {0.00, 0.02592, 0.077, 0.05892, 0.21113, 0.023, 10.88, 1.078}, -- Static / Taxi
-            [2]  = {0.08, 0.02592, 0.077, 0.05930, 0.14779, 0.162, 13.38, 1.264}, --Clean Stall Speed (Vs) / Deep Dogfight
-            [3]  = {0.15, 0.02530, 0.078, 0.06027, 0.12625, 0.347, 14.92, 1.379}, -- Zoom Climb Threshold / Final Approach
-            [4]  = {0.24, 0.02460, 0.078, 0.06252, 0.07389, 0.509, 15.91, 1.437}, -- Corner Speed / Optimal Sustained Turn
-            [5]  = {0.34, 0.02397, 0.078, 0.06662, 0.05489, 0.579, 16.11, 1.408}, -- High Energy Combat / Peak Roll Rate
-            [6]  = {0.44, 0.02356, 0.078, 0.07306, 0.04223, 0.405, 14.61, 1.221}, -- Max Level Speed (Vmax) / Fast Cruise
-            [7]  = {0.55, 0.02356, 0.078, 0.08447, 0.08445, 0.234, 10.93, 0.934}, -- Dive Entry (Vne) / Heavy Control Stiffening
-            [8]  = {0.65, 0.02356, 0.078, 0.10202, 0.21113, 0.130, 7.81, 0.690}, -- Wave Drag Onset (M_CR) / Roll Lockout
-            [9]  = {0.75, 0.02356, 0.063, 0.13467, 0.84451, 0.069, 6.26, 0.460}, -- Transonic Drag Divergence (M_DD)
-            [10] = {0.85, 0.02356, 0.042, 0.21231, 3.37803, 0.026, 5.08, 0.259}, -- Terminal Structural Shock / Safety Limit
+            [1]  = {0.00, 0.03987, 0.077, 0.05892, 0.21113, 0.023, 10.88, 1.078}, -- Static / Taxi
+            [2]  = {0.08, 0.03987, 0.077, 0.05930, 0.14779, 0.162, 13.38, 1.264}, --Clean Stall Speed (Vs) / Deep Dogfight
+            [3]  = {0.15, 0.03893, 0.078, 0.06027, 0.12625, 0.347, 14.92, 1.379}, -- Zoom Climb Threshold / Final Approach
+            [4]  = {0.24, 0.03784, 0.078, 0.06252, 0.07389, 0.509, 15.91, 1.437}, -- Corner Speed / Optimal Sustained Turn
+            [5]  = {0.34, 0.03687, 0.078, 0.06662, 0.05489, 0.579, 16.11, 1.408}, -- High Energy Combat / Peak Roll Rate
+            [6]  = {0.44, 0.03625, 0.078, 0.07306, 0.04223, 0.405, 14.61, 1.221}, -- Max Level Speed (Vmax) / Fast Cruise
+            [7]  = {0.55, 0.03625, 0.078, 0.08447, 0.08445, 0.234, 10.93, 0.934}, -- Dive Entry (Vne) / Heavy Control Stiffening
+            [8]  = {0.65, 0.03625, 0.078, 0.10202, 0.21113, 0.130, 7.81, 0.690}, -- Wave Drag Onset (M_CR) / Roll Lockout
+            [9]  = {0.75, 0.03625, 0.063, 0.13467, 0.84451, 0.069, 6.26, 0.460}, -- Transonic Drag Divergence (M_DD)
+            [10] = {0.85, 0.03625, 0.042, 0.21231, 3.37803, 0.026, 5.08, 0.259}, -- Terminal Structural Shock / Safety Limit
         }, -- end of table_data
     }, -- end of aerodynamics
 
@@ -354,7 +354,7 @@ SFM_Data = {
         MaksRUD               = 1.00, -- 100% Military Dry Power Position
         ForsRUD               = 1.00, -- Emergency War Power (WEP) Position
         typeng                = 2, -- [enum] 2 = Piston engine with propeller dynamics
-        type                  = "Piston", -- Engine Architecture ******************************
+        type                  = "Radial", -- XRAY-FIX 2026-11-28: no volver a "Piston" (con XRayShape se paran los motores)
         Startup_Prework       = 12, -- Cranking duration before ignition
         Startup_RPMs          = { {0, 0}, {1, 66}, {4.6, 66}, {5, 300}, {5.5, 450}, {7, 500}, {9, 800}, {12, 900} },
         Startup_Ignition_Time = 7, -- Seconds to cylinder firing catch
@@ -373,9 +373,9 @@ SFM_Data = {
         k_boost               = 1.50, -- Supercharger boost stage multiplier
         k_cfug                = 0.0015, -- Centrifugal compressor pressure rise factor
         k_vel                 = 0.014, -- Intake ram air recovery factor
-        k_adiab_1             = 0.0379, -- Supercharger Stage 1 charge heating coefficient
-        k_adiab_2             = 0.0562, -- Supercharger Stage 2 charge heating coefficient
-        k_after_cool          = 0.700, -- Engine intercooling booster efficiency
+        k_adiab_1             = 0.023, -- Supercharger Stage 1 charge heating coefficient
+        k_adiab_2             = 0.045, -- Supercharger Stage 2 charge heating coefficient
+        k_after_cool          = 0, -- Engine intercooling booster efficiency
         MAX_Manifold_P_1      = 135000, -- [Pa] Max continuous/METO manifold pressure
         MAX_Manifold_P_2      = 147990, -- [Pa] Military dry takeoff manifold pressure
         MAX_Manifold_P_3      = 147990, -- [Pa] WEP wet emergency manifold pressure
@@ -403,14 +403,14 @@ SFM_Data = {
 
         -- Cooling, Friction & Governor Dynamics
         dcx_eng               = 0.021, -- Engine cooling and momentum intake drag
-        Nu_0                  = 1.20, -- Propeller static thrust coefficient at V=0
+        Nu_0                  = 1.2, -- Propeller static thrust coefficient at V=0
         Nu_1                  = 0.89, -- Propeller advance ratio (J) decay coefficient
         Nu_2                  = 0.0009, -- Helical tip Mach shock loss coefficient
-        -- AI-CAL 2026-11-28: ajuste SOLO para la IA (calibrado en DCS). Originales: N_indic_0 = 1320000; columna Cx0 x0.65; potencia x0.38
+        -- SFM v2.6 2026-12-02: sustituye la calibracion AI-CAL anterior (recortes de potencia y Cx0). Ver claude/sfm-ia-auditoria-estilo-ed.md
         -- AI-TKO 2026-11-28: prioridad despegue: 55 % de la potencia original 1320000 (antes 501600)
-        N_indic_0             = 726000, -- [W] Indicated thermodynamic power
-        N_fr_0                = 0.040, -- Static mechanical friction mean effective pressure
-        N_fr_1                = 0.001, -- Viscous friction decay with piston speed
+        N_indic_0             = 675238, -- SFM v2.6 2026-12-02: P 1770 CV x 21,536 / 42.1 L (antes recorte de IA)
+        N_fr_0                = 0.0475, -- SFM v2.6: ED x N/1023040
+        N_fr_1                = 0.0132, -- SFM v2.6: ED x N/1023040
         P_oil                 = 495438, -- [Pa] Engine oil operating pressure
         k_oil                 = 0.00004, -- Oil viscosity shearing resistance
         k_piston              = 3000, -- IMEP piston velocity scaler
