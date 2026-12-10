@@ -14,6 +14,17 @@ From 1.1 on, releases are full packages. Older hotfixes are cumulative on top of
 - SBD and B6N2: induced drag was 3.7 times too high; fixed. SBD now uses its real engine (R-1820-60, 1200 hp).
 - Result in the DCS test (AI Ace, combat weight): **13 of 14 aircraft within 5 % of their historical speed**, at low level and at critical altitude. Details: [docs/sfm](docs/sfm/README.md).
 
+### New aircraft (former standalone mods) *(needs testing inside the modpack)*
+- **Lockheed P-38G Lightning** (`P-38G`): 5 liveries.
+- **Nakajima B5N2 Kate** (`b5n2`): 2 liveries, Type 91 torpedo and Japanese bombs.
+- **Aichi D3A2 Val** (`d3a2`): 2 liveries.
+- **Nakajima Ki-49-II Donryu** (`ki49_donryu`): 1 livery.
+- **Mitsubishi Ki-21-II Sally** (`ki21_sally`, standalone V4.0.0): 1 livery.
+- **Kawanishi H8K2 Emily** (`h8k2`): 2 liveries.
+- Kate, Val and Emily ordnance now loads from `database/Weapons/PTO43SA_weapons.lua` (guarded, `PTO43SA_` names).
+- **Ki-49 and Ki-21:** removed two bomb options the modpack never declared (`PTO43_IJN_TYPE98_250KG`, `PTO43_IJN_TYPE2_500KG`); the `PTO_JP_*` 250 / 500 kg bombs remain.
+- **Do not activate these standalone mods together with the modpack** (the same aircraft would be declared twice).
+
 ### Aircraft
 - **F6F Hellcat:** replaced by the Hellcat V3.0 model (`f6f_hellcat`) with three liveries. The old `F6F5` entry is no longer loaded.
 - **D4Y2 Suisei (Judy):** back in the modpack, with three liveries. Fixed "Corrupt damage model" (damage parts missing in the lua).
@@ -24,6 +35,7 @@ From 1.1 on, releases are full packages. Older hotfixes are cumulative on top of
 - **12.7 mm (.50 cal and Ho-103):** the bullets had twice the drag of ED's .50 and fell short. They now use ED's drag. Hit rates in the test: F6F 24 %, Ki-43 26 %, F4F 13 % (ED P-51D: 11 %).
 
 ### Known issues
+- **Ki-49 Donryu:** no mission editor picture (`ki49_donryu.png` never existed in the standalone).
 - **P-39:** 10 % slow at altitude.
 - **AI climb** is 13–60 % faster than the historical figures (ED's own P-51D AI is about 30 % faster too).
 - **F6F:** in equal-start dogfights it does not open fire on the Ki-43. Under investigation.

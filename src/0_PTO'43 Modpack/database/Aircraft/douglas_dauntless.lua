@@ -80,7 +80,7 @@ safe_declare_shell({
 local function USN_Browning50_127mm(tbl)
     tbl.category                = CAT_GUN_MOUNT
     tbl.name                    = tbl.name or "USN_Browning50_127mm"
-    tbl.supply                  = {shells = {"PTO_127mm_M2"}, mixes = {{1}}, count = tbl.count or 360}
+    tbl.supply                  = {shells = {"PTO_127mm_M2", "50Browning_API_M8", "50Browning_APIT_M20"}, mixes = {{1, 2, 1, 2, 3}}, count = tbl.count or 360}
     tbl.gun                     = {
         max_burst_length = tbl.max_burst_length or 50,
         rates            = {800},
@@ -106,7 +106,7 @@ end
 local function USN_TwinBrowning30_762mm(tbl)
     tbl.category                = CAT_GUN_MOUNT
     tbl.name                    = tbl.name or "USN_TwinBrowning30_762mm"
-    tbl.supply                  = {shells = {"PTO_3006_M2"}, mixes = {{1}}, count = tbl.count or 1000}
+    tbl.supply                  = {shells = {"PTO_3006_M2", "PTO_3006_M1_INC"}, mixes = {{1, 1, 2}}, count = tbl.count or 1000}
     tbl.gun                     = {
         max_burst_length = tbl.max_burst_length or 75,
         rates            = {1200},

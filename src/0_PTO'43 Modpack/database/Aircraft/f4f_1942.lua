@@ -115,8 +115,8 @@ local function PTO_Wildcat_M2(tbl)
     tbl.name                    = "PTO_Wildcat_Browning_M2"
     tbl.display_name            = _("Browning .50 M2 (F4F)")
     tbl.supply                  = tbl.supply or {
-        shells = {"PTO_50BMG_Wildcat_AP", "PTO_50BMG_Wildcat_Tracer"},
-        mixes  = {{1, 1, 2, 1}},
+        shells = {"PTO_50BMG_Wildcat_AP", "50Browning_API_M8", "50Browning_APIT_M20"},
+        mixes  = {{1, 2, 1, 2, 3}}, -- AP, API, AP, API, APIT (ED .50 incendiaries)
         count  = tbl.count or 240,
     }
     tbl.gun = {

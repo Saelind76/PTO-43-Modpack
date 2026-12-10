@@ -1,0 +1,451 @@
+﻿"The Fork-Tailed Devil"
+
+The P-38 incorporated many firsts into its design, these included the following:
+
+
+
+    The first fighter to use a tricycle landing gear.
+    The only American fighter in operational production status from the start to the finish of the war.
+    First to encounter compressibility problems.
+    First to demonstrate capability of a fighter flying across the North Atlantic for delivery to Europe.
+    Only aircraft to be equipped with irreversible power-boosted flight controls.
+    First fighter to fly anywhere with two torpedoes.
+    First fighter to demonstrate a non-stop, un-refueled range of over 3,000 miles.
+    First fighter to carry a 4,000 lb. bomb load in wartime conditions.
+    Only massed produced, single seat, twin engine fighter in World War II.
+	
+P-38	
+
+Crew 	1		Naval or ground based 	Ground
+First flight (prototype) 	27 Januari 1939 		Operational Service 	August 1941 - 1957
+Manufacturer 	Lockheed Aircraft Corporation 		Number produced 	10.036 total, 3.923 this version
+Metric system
+Length 	11.53 m 		Height 	3.91 m
+Empty weight 	5806 kg 		Operational weight 	9390 kg typical,
+9798 kg max
+Wing Span 	15.85 m 		Wing Aspect ratio 	8.24
+Wing Area 	30.47 m² 		Service ceiling 	13411 m
+Maximum speed 	666 km/h at 7620 m 		Cruising speed 	467 km/h at 3048 m
+Initial climb rate 	Climb to 6.095 m in 7 min 0 sec 		Range 	1891 km typical,
+4184 km max
+Fuel capacity internal 	1.295 liters 		Fuel capacity external 	Up to 2.271 liters in two × 1.135, 625, or 568 liters drop tanks
+Machine guns 	4 × 12,7 mm Browning MG53-2 fixed forward-firing in the nose, 500 rounds each 		Cannons 	1 × 20 mm Hispano M2(C) fixed forward-firing in the nose, 150 rounds
+Bomb load 	Up to 1.814 kg, carried carried on 4 underwing hardpoints, rated at 907 kg (inner pair) and 227 kg (outer pair) each. General disposables load consisted of:
+
+    2 × 907 kg, 726 kg, 454 kg or 227 kg bombs on the inner pair
+
+		Torpedoes/rockets 	
+
+    10 × 127 mm HVAR rockets on the outer hardpoints when the bombload was reduced to 1,000 lb
+    provisions for 4 × M10 triple launchers (also called Christmas Trees) for 114 mm rockets on the sides of the nacelles and on the outer hardpoints
+
+U.S. bombs  WW-2
+Name
+	Use
+	Total Weight
+	Explosive
+	Notes
+M52
+	Heavily armored warships
+	1000 lb (454 kg)
+	50 lb (23 kg) Explosive D
+	Converted from naval shells. Obsolescent by 1943.
+M60
+	Heavily armored warships 	900 lb (408 kg)
+	45 lb (20 kg) Explosive D
+	Converted from naval shells. Obsolescent by 1943.
+M61
+	Heavily armored warships 	800 lb (363 kg)
+	40 lb (18 kg) Explosive D
+	Converted from naval shells. Obsolescent by 1943.
+M62
+	Heavily armored warships 	600 lb (272 kg)
+	30 lb (14 kg) Explosive d
+	Converted from naval shells. Obsolescent by 1943.
+M63
+	Heavily armored warships 	1400 lb (635 kg)
+	70 lb (32 kg) Explosive D
+	Converted from naval shells. Obsolescent by 1943.
+AN-Mk1
+	Heavily armored warships 	1600 lb (726kg)
+	209 lb (95 kg) Explosive D
+	Introduced May 1942. Capable of penetrating 5" (127mm) deck armor from a 4500' (1370m) in a 300 knot 60 degree dive. Too heavy for delivery by naval aircraft other than the TBF Avenger or SB2C Helldiver. Typical carrier loadout rarely exceeded 20 bombs.
+AN-Mk33
+	Heavily armored warships 	1000 lb (454 kg)
+	150 lb (68 kg) Explosive D
+	Introduced October 1942. Capable of penetrating 5" (127mm) deck armor from a 6500' (1980m) in a 300 knot 60 degree dive. Widely used from its introduction date to the end of the war.
+AN-M58A1
+	Lightly armored warships, reinforced concrete
+	500 lb (227 kg)
+	145 lb (66 kg)
+	
+AN-M59
+	Lightly armored warships, reinforced concrete 	1000 lb (454 kg)
+	303 lb (137 kg)
+	
+M34
+	General purpose
+	2050 lb (930 kg)
+	1113 lb (505 kg) TNT
+	M66 was very similar. Too heavy for delivery by naval aircraft other than the TBF Avenger. Typical carrier loadout rarely exceeded 20 bombs.
+M44
+	General purpose
+	1028 lb (466 kg)
+	595 lb (270 kg) TNT
+	Mk 36 was very similar
+AN-M30
+	General purpose
+	100 lb (45 kg)
+	54 lb (24 kg)
+	
+AN-M57
+	General purpose
+	250 lb (113 kg)
+	123 lb (56 kg)
+	
+AN-M64
+	General purpose
+	500 lb (227 kg)
+	262 lb (119 kg)
+	M43 was very similar.
+AN-M65
+	General purpose
+	1000 lb (454 kg)
+	530 lb (240 kg)
+	
+AN-M66
+	General purpose
+	2000 lb (907 kg)
+	1061 lb (481 kg)
+	
+AN-M56
+	Block buster
+	4000 lb (1814 kg)
+	3245 lb (1472 kg)
+	Thin case bomb for razing entire city blocks. Likely saw little use in the Far East.
+Mk 17
+	Antisubmarine
+	325 lb (147 kg)
+	234 lb (106 kg) TNT
+	Available in quantity early in the war. Had impact and hydrostatic fuses, the latter rather unreliable. Tended to ricochet until a nose plate was added. A flat nose version was eventually introduced as Mk 41.
+Mk 44
+	Antisubmarine
+	330 lb (150 kg)
+	249 lb (113 kg) Torpex
+	As with Mk 17, the original design tended to ricochet and a flat nose version (AN-Mk47) was introduced.
+Mk 53
+	Antisubmarine
+	330 lb (150 kg)
+	225 lb (102 kg) TNT
+	Introduced late in the war. Moved the fuse to the tail for greater reliability. An improved version (Mk 54) with Torpex fill saw lengthy service postwar.
+AN-Mk29
+	Antisubmarine
+	650 lb (295 kg)
+	464 lb (210 kg)
+	
+AN-M40
+	Airfields and personnel
+	23 lb (10 kg)
+	2.7 lb (1.2 kg)
+	Standardized version of the parafrag bomb.
+AN-M41
+	Airfields and personnel 	20 lb (9 kg)
+	2.7 lb (1.2 kg)
+	Finned version of parafrag bomb to be dropped from altitude.
+M26
+	Airfields and personnel 	500 lb (227 kg)
+	Cluster of 25 AN-M41
+	Standardized fragmentation cluster
+M47A2
+	Chemical
+	100 lb (45 kg)
+	68 lb (31 kg)
+	Fill was mustard, HS (tear gas), or white phosphorus. The incendiary version acquired a bad reputation for sensitivity.
+M70
+	Chemical
+	115 lb (52 kg)
+	64 lb (29 kg)
+	Fill was mustard, HS (tear gas), or white phosphorus.
+AN-M50A1
+	Incendiary
+	4 lb (1.8 kg)
+	1.8 lb (0.8 kg) thermate
+	Thermate in a magnesium alloy body. Usually used in clusters of 5 with burster charge. The M54 was a version using a steel casing to economize on expensive magnesium that was dropped by the Doolittle raiders.
+M69
+	Incendiary
+	6.2 lb (2.8 kg)
+	
+	Used in the firebombing of Japan. Usually delivered in clusters of 60 with burster charge set to go off at about 2000' (600m) altitude. Each M-69 trailed a three foot (1 meter) cloth strip that slowed the bomb and stabilized its descent. A few seconds after the bomb hit a solid surface, a small charge went off, spreading the napalm as much as 100 feet (30 meters) and igniting it.
+M74
+	Incendiary
+	8.5 lb (3.9 kg)
+	
+	Used in the firebombing of Japan, where it superseded the M69. It used the same case but eliminated the streamer in favor of a heavier charge of napalm. It used a three-way fuse that detonated the bomb no matter how it landed, and it spread its napalm twice as far as the M69.
+M76
+	Incendiary
+	500 lb (227 kg)
+	174 lbs (79 kg) "goop", a mixture of powdered magnesium and asphalt.
+	Used in the firebombing of Japan, mostly by pathfinder bombers to mark targets. Known as the "block burner."
+M24
+	Illumination
+	44 lb (20kg)
+	
+	Burned 3 minutes with a million candlepower.
+AN-M26
+	Illumination
+	53 lb (24 kg)
+	
+	Burned 3 minutes with 800,000 candlepower.
+M8A1
+	Illumination
+	16 lb (7 kg)
+	
+	Burned 3 minutes with 400,000 candlepower.
+
+	
+	Armament
+
+    1× Hispano M2(C) 20 mm cannon with 150 rounds
+    4× M2 Browning machine gun 0.50 in (12.7 mm) machine guns with 500 rpg.
+
+    4× M10 three-tube 4.5 in (112 mm) rocket launchers; or:
+        Inner hardpoints:
+            2× 2,000 lb (907 kg) bombs or drop tanks; or
+            2× 1,000 lb (454 kg) bombs or drop tanks, plus either
+                4× 500 lb (227 kg) bombs or
+                4× 250 lb (113 kg) bombs; or
+            6× 500 lb (227 kg) bombs; or
+            6× 250 lb (113 kg) bombs
+        Outer hardpoints:
+            10× 5 in (127 mm) HVARs (High Velocity Aircraft Rockets); or
+            2× 500 lb (227 kg) bombs; or
+            2× 250 lb (113 kg) bombs[/spoiler]
+
+ 
+ 
+  LOCKHEED P-38 LIGHTNING
+Specifications
+Type: Single Seat Long Range Fighter
+Origin: Lockheed
+Models: XP-38 to P-38M, F-4 and F-5
+First Flight: January 27 1939 (XP-38)
+Service Delivery: June 8, 1941 (USAAC)
+Combat Debut: August 1942
+Final Delivery: September 1945
+Total Produced: 9,942
+Powerplant:
+Allison V-1710 Liquid Cooled V12
+(All P-38 engines handed with opposite propeller rotation, hence pairs of engine sub-type numbers)
+   XP-38: 1,090hp V-1710-11/15 (C9)¹
+   YP-38: 1,150hp V-1710-27/29 (F2)
+   P-38E: 1,225hp V-1710-49/52
+   P-38F: 1,225hp V-1710-49/53 (F5)
+   P-38G: 1,325hp V-1710-51/55
+   P-38H to P-38J: 1,425hp V-1710-89/91
+   P-38M: 1,600hp V-1710-111/113
+      ¹Inwardly rotating airscrews.
+Fluids:
+Fuel Capacity: Internal
+    Early model through H: 306 U.S. Gallons
+    P-38L & J: 416 U.S. Gallons
+Fuel Capacity: External
+    Typical: (2) 165 U.S. gallon tanks
+    Ferry: (2) 300 U.S.gallon tanks.
+Fuel Grade: 115/145 in the 8th Air Force
+Fuel Specifications:
+    AN-7-28, Grde 100/130 or AN-7-26, Grade 91
+Engine Oil Capacity: 13 U.S. Gallons¹
+    Type: AN-VV-O-446, Grade 1120²
+      ¹ Each Engine
+       ² AN-VV-O-446, Grade 1100A for cold weather operations
+Supercharger Oil Type:
+   AN-VV-446, Grade 1065
+Engine Coolant Type:
+   AN-E-2 (Ethylene Glycol-inhibited w. NaMBT)
+Hydraulic Fluid Type: AN-VV-O-366
+
+Other systems:
+Oxygen System Low pressure: 400-450 psi
+Dimensions: Typical
+Wing span: 15.86m (52 ft.)
+Length: 11.53m (37 ft. 10 in.)*
+Height: 3.9m (9 ft. 10 in.)
+Wing Surface Area: 327.5 sq. ft.
+*F-5G, P-38M and certain "droop-snoot" conversions fractionally longer
+	  	Performance:
+Maximum Speed:
+    YP-38: 405 mph at 20,000 ft.
+    P-38F-15-LO: 347 mph at 5,000 ft.
+    P-38F-15-LO: 351 mph at 10,000 ft.
+    P-38F-15-LO: 395 mph at 25,000 ft.
+    P-38G-1-LO: 345 mph at 5,000 ft.
+    P-38G-1-LO: 360 mph at 10,000 ft.
+    P-38G-1-LO: 400 mph at 25,000 ft.
+    P-38J-25-LO: 360 mph at 5,000 ft.
+    P-38J-25-LO: 390 mph at 15,000 ft.
+    P-38J-25-LO: 414 mph at 25,000 ft.
+
+Initial climb:
+      About 2,850 ft. (870m) per minute
+
+Time To Climb:
+    YP-38: 6 minutes to 20,000 ft.
+    P-38F-15-LO: 4 minutes to 10,000 ft.
+    P-38F-15-LO: 8.8 minutes to 20,000 ft.
+    P-38G-1-LO: 3.7 minutes to 10,000 ft.
+    P-38FG-1-LO: 8.5 minutes to 20,000 ft.
+    P-38J-25-LO: 2 minutes to 5,000 ft.
+    P-38J-25-LO: 5 minutes to 15,000 ft.
+    P-38J-25-LO: 7 minutes to 20,000 ft.
+
+Service Ceiling:
+    P-38F-15-LO & P-38G-1-LO:
+      39,000 ft.
+    P-38H, J, L: 44,000 ft.
+
+Range: Internal Fuel
+    P-38F-15-LO:
+      400 mi at 333 mph at 25,000 ft.
+    P-38F-15-LO:
+      900 mi at 219 mph at 10,000 ft.
+    P-38G-1-LO:
+      350 mi at 333 mph at 25,000 ft.
+    P-38G-1-LO:
+      850 mi at 219 mph at 10,000 ft.
+    P-38J-25-LO:
+      475 mi at 339 mph at 25,000 ft.
+    P-38J-25-LO:
+      800 mi at 285 mph at 10,000 ft.
+    P-38J-25-LO:
+      1,175 mi at 175 mph at 10,000 ft.
+
+Range: Max. Fuel
+    2,260 Miles at 186 mph at 10,000 ft.
+Avionics:
+P-38G - SCR-274N radio.
+P-38M - nightfighter equipped with ASH radar)
+
+Weights:
+Type:
+	Empty:
+	Loaded:
+	Maximum:
+YP-38
+	-
+	- 	14,348 lbs. (6,508 kg.)
+P-38D
+	-
+	- 	15,500 lbs. (7,031 kg.)
+P-38E
+	-
+	- 	15,482 lbs. (7,023 kg.)
+P-38F-15-LO
+	12,264 lbs.(5,563 kg.)
+	15,900 lbs.(7,212 kg.)
+	19,900 lbs. (9,026 kg.)
+P-38G-1-LO
+	12,200 lbs.(5,538 kg.)
+	15,800 lbs.(7,167 kg.)
+	19,800 lbs. (8,981 kg.)
+P-38H
+	-
+	- 	20,300 lbs. (9,208 kg.)
+P-38J-25-LO
+	12,780 lbs.(5,797 kg.)
+	17,500 lbs.(7,938 kg.)
+	21,600 lbs. (9,798 kg.)
+P-38H
+	-
+	- 	21,600 lbs. (9,798 kg.)
+
+Armament:
+XP-38:
+Four 23mm Madsen Cannon with 50 r.p.g.
+Four .50 Colt-Browning MG 53 m.g. with 1,000 r.p.g.
+YP-38: 37mm Oldsmobile cannon, two .50 and two .30 machine guns
+P-38: 37mm Oldsmobile cannon and four .50 machine guns.
+	  	P-38E:
+20mm Hispano M1 Cannon with 150 rounds
+Four .50 Colt-Browning MG 53-2 m.g. with 500 rounds per gun.
+P-38L:
+20mm Hispano M2(C) Cannon with 150 rounds
+Four .50 Colt-Browning MG 53-2 m.g. with 500 rounds per gun.
+Bombs and other Drop Ordnance:
+P-38F First model to incorporate in wing pylons and could accomodate 1,000lbs of bombs, torpedoes, tanks or other stores. 
+
+
+
+
+	P-38L: This model had a bomb load of 4,000 lbs of bombs or ten rockets. This model was often used in level flight bombing with formations being led by a Droop-Snoot conversion. (See below)
+
+
+Like many Second World War fighter aircraft the P-38 soon developed into a formidable fighter bomber, capable of carrying two 2,000lb bombs on internal fuel. This 4,000lb payload was the same as that carried by early B-17 bombers or by the de Havilland Mosquito B Mk XVI. However, while the bomber Mosquitoes had a clear nose to aid bomb aiming, the solid nose of the standard P-38 limited the accuracy possible with level bombing.
+
+The P-38 Droop Snoot was developed to act as a bomber leader for formations of standard P-38J fighter bombers. The original idea was proposed by two officers based at the 8th Air Force Headquarters – Colonels Cass Hough and Don Ostrander. The development work was carried out at Lockheed’s modification centre at Langford Lodge, Northern Island, where a P-38H had its guns removed, and replaced by a wooden mock-up of the proposed bombardier’s position. This aircraft was used for flight tests.
+
+The key to the Droop Snoot project was the new nose. The guns were replaced by a bombardier/ navigator’s position, with a transparent Plexiglas bubble nose cone (similar in profile to that used on the Mosquito). The nose contained a Norden bombsight, the bomb release controls and navigation equipment. It is not entirely clear how many Droop Snoots were produced. Twenty three P-38Js were converted to the new role at Langford Lodge. One hundred conversion kits was also produced, but it is not clear how many were used.
+
+Less well known is the second part of the Droop Snoot modification. This was carried out on the other aircraft in a P-38 group, and allowed the bomb aimer in the Droop Snoot aircraft to drop the bombs for an entire group. By October 1944 all three P-38 groups in the 9th Air Force were equipped to carry out Droop Snoot missions.
+
+The Droop Snoot entered active service on 10 April 1944, when one was used to lead forty-two P-38Js of the 20th Fighter Group against the Luftwaffe base at Gutersloh in Germany. P-38 Droop Snoots could be found serving from bases in Britain and Italy throughout the rest of the war. 
+     
+The Lightning P-38J, P-38L
+The definitive P-38J was introduced in August 1943. The twin booms of previous Lightnings featured a sleek, art-deco streamlining. However, the turbocharger intercooler system that had been housed in the leading edges of the wings had proven vulnerable to combat damage and could explode if the wrong series of controls were mistakenly activated. Ultimately, they were inefficient, subsequently, engine fit was rethought.
+
+The most noticeable feature of the new fit was that the intercooler radiators were placed under the prop hub at the front of the booms, forming a "chin" that made the P-38J visibly different from its predecessors. The space left open in the wings was replaced with fuel tanks, further increasing the aircraft's long range. The revised radiator configuration made cooling much more efficient and improved both performance and reliability.
+
+Late production P-38Js also finally ameliorated the compressibility problem through the introduction of minor aerodynamic changes, particularly the addition of a set of small dive flaps just outboard of the engines on the bottom centerline of the wings. With these improvements, a USAAF pilot reported a dive speed of almost 970 km/h (600 mph) and recovered in one piece. After the Second World War, it was realized that the reported air speed had to be corrected for compressibility error as well, so the actual dive speed was lower than reported.
+
+Finally, later production of the P-38J was equipped with power-boosted flight controls, one of the first times such a system was fitted to a fighter, and did much to improve the Lightning's roll rate at high speeds and maneuverability. With a truly satisfactory Lightning in place, Lockheed ramped up production, working with subcontractors across the country to produce hundreds of Lightnings each month. Some 2,970 P-38Js were built.
+
+There were two P-38Ks developed in 1942-1943. The first was a modified P-38E with the Hamilton Standard propellers being fitted to the P-47 and the new intercoolers being developed for the P-38J, its performance led to the development on the second aircraft. A modified P-38G (re-designated P-38K-1-LO) was fitted with the propellers and a new Allison engine with 100 more bhp than even the later P-38L. In tests it was rated at 432 mph in Military Power and predicted to exceed 450 mph in War Emergency Power with a similar increase in rate of climb, load, ceiling and range. However, the War board refused the change due to the two to three-week shutdown of the Lightning production line needed to redesign the cowlings to accomodate the new engine.
+
+The P-38L was the most numerous variant of the Lightning, with 3,923 built, 113 by Consolidated-Vultee in their Nashville plant. It entered service with the USAAF in June of 1944, just in time for close support of Allied troops who invaded occupied France on D-Day. Lockheed production of the Lighting was distinguished by a suffix consisting of a production block number followed by "LO," for example "P-38L-1-LO," while Consolidated-Vultee production was distinguished by a block number followed by "VN," for example "P-38L-5-VN."
+
+The P-38L was the first Lightning to offer zero-length rocket launchers, at first, with seven HVARs (high velocity aircraft rockets) on pylons beneath each wing but later with ten rockets on each wing on "Christmas tree" launch racks. The P-38L also had strengthened stores pylons to allow carriage of 900 kg (2,000 pound) bombs or 1,140 liter (300 US gallon) drop tanks.
+
+200 P-38J airframes were modified in production to become unarmed F-5B photo-reconnaissance aircraft, while hundreds of other P-38Js and P-38Ls were field-modified to become F-5Es, F-5Fs, and F-5Gs. A few P-38Ls were field-modified to become two-seat TP-38L familiarization trainers.
+
+Late model Lightnings were delivered unpainted, as per USAAF policy established in 1944. At first, field units tried to paint them, since pilots worried about being too visible to the enemy, but it turned out the reduction in weight was a minor plus in combat.
+
+15 P-38Js and P-38Ls were flown by the Nationalist Chinese late in the war, and, after the war, they also received a similar number of F-5Es and F-5Gs.
+
+The new P-38 Lightning was operated by the US Army Eighth Air Force in Europe beginning in 1943 for long-range escort missions, but did not achieve great success in this role. This was partly because it was harder to fly than a single-engine aircraft and, since it had no engine in front of the pilot to keep him warm, it was an "ice-box" on high-altitude missions. Still, the main reason for the P-38's relative failure in high-altitude operations in the European Theatre was due to engine failures experienced above 20,000 feet. The reasons for frequent engine failures were due to failing spark plugs and other parts that could not use the European, rain-drenched fuel.
+
+The P-38L-5 - the most common sub-variant of the P-38L - had a modified cockpit heating system which consisted of a plug in the cockpit in which the pilot would plug his heat suit wire, giving him more comfort. As well, P-38L's were fitted with hydraulically operated dive flaps and ailerons, giving them better handling at higher speeds. These Lightnings also received the uprated V-1710-111/113 (F30) engines, and this dramatically lowered the amount of engine failure problems experienced at high altitude. By this time, however, the earlier P-38 models had left a negative reputation in the minds of those in charge of fighter escort for USAAF bombers and had been replaced by the more fuel-efficient, agile and cheaper-to-produce P-51 Mustang.
+
+The Eighth operated F-5 recon variants with more enthusiasm and success. They were also operated by a Free French squadron, which worked as part of the USAAF Twelfth Air Force; the French would continue to operate the type up to 1952.
+
+Unfortunately, since F-5s operated alone, when their missions went wrong, they generally disappeared without a trace. The noted aviation pioneer and writer Antoine de Saint-Exupery vanished in an F-5 while on a reconnaissance mission over Lyon, France, on 31 July 1944. recently, a French scuba diver found the wreckage of a Lightning in the Mediterranean off the coast of Marseille in 2000, and it was confirmed in April 2004 as Saint-Exupery's.
+
+The RAF's legendary photo-recon.. "ace," Wing Commander Adrian Warburton DSO DFC, was the pilot of a Lockheed F-5B borrowed from the USAAF that took off on 12 April 1944 to photograph targets in Germany. W/C Warburton failed to arrive at the rendezvous point and was never seen again. (In 2003, remains uncovered in Germany from a wrecked USAAF F-5B Lightning were found to be his aircraft.)
+
+Despite its mixed career in Europe, the Lightning remained an outstanding success in the Pacific. Freezing cockpits were not a problem in the warm tropics. In fact, since there was no way to open a window while in flight, as it caused buffeting by setting up turbulence through the tailplane, it was often too hot, and pilots would fly stripped down to shorts, tennis shoes, and parachute.
+
+The P-38 fought all around the Pacific, from the Aleutians to New Guinea to Burma and China. A P-38 piloted by Clay Tice was the first American aircraft to land in Japan after VJ-Day, when he and his wingman set down on Nitagahara because his wingman was low on fuel. 
+ 	The P-332 was originally manufactured for Britain, but was never delivered due to contract disputes. It was used as a fighter trainer by American forces because it lacked turbochargers, and was derisively referred to as the "Castrated P-38".
+
+The P-38D was equipped with 1150 hp (857 kW) V-1710-27/29 engines and had a M4 37mm cannon in place of the 20mm cannon.
+
+The P-38F introduced pylons for 1000 lb (454 kg) bombs or 150 gallon (568 liter) drop tanks and introduced a combat flap setting to improve maneuverability.
+
+The P-38H introduced 1425 hp (1062 kW) V-1710-89/91 engines.
+
+The P-38J had an improved engine arrangement that permitted installation of wing leading edge fuel tanks with an additional 55 gallons (208 liters) of fuel. It could reach 414 mph (666 km/h) at 25,000 feet (7620 m).
+
+The P-38L was equipped with 1600 hp (1193 kW) V-1710-111/113 engines and could carry 4000 lbs (1814 kg) of bombs or two 300 gallon (1135 liter) drop tanks and ten rockets.
+
+The F-4 and F-5 variants were photoreconnaissance aircraft in which the nose armament was replaced with four K-17 cameras.
+
+Inner Hardpoints:
+Two....................... 2,000 lb...............907 kg bombs or drop tanks; or
+Two....................... 1,000 lb...............454 kg bombs or drop tanks, plus EITHER
+Four........................ 500 lb...............227 kg bombs OR
+Four........................ 250 lb...............113 kg bombs; OR
+Six......................... 500 lb...............227 kg bombs OR
+Six..........................250 lb...............113 kg bombs
+
+Outer Hardpoints:
+Ten........................... 5 in...............127 mm HVARs (High Velocity Aircraft Rocket); or
+Two......................... 500 lb...............227 kg bombs OR
+Two......................... 250 lb...............113 kg bombs

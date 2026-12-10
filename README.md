@@ -12,8 +12,8 @@ Install instructions are on the release page. Changes: [CHANGELOG.md](CHANGELOG.
 ## In the current beta
 
 ### Aircraft
-- **United States:** Grumman F4F Wildcat, Grumman F6F Hellcat, Douglas SBD Dauntless, Bell P-39N Airacobra, North American AT-6D Texan
-- **Japan:** [Mitsubishi A6M3 Model 32 Hamp](docs/JAP/Aircraft/A6M3_Zero_Hamp/info.md), [Nakajima Ki-43-II Hayabusa (Oscar)](docs/JAP/Aircraft/Ki-43_Hayabusa/info.md), [Kawasaki Ki-61 Hien (Tony)](docs/JAP/Aircraft/Ki-61_Hien/info.md), Kawasaki Ki-45 KAIc Toryu, Nakajima B6N Jill, Mitsubishi G4M2 Betty, [Nakajima Ki-44 Shoki (Tojo)](docs/JAP/Aircraft/Ki-44_Shoki/info.md), Yokosuka D4Y2 Suisei (Judy) *(BETA 1.3)*
+- **United States:** Grumman F4F Wildcat, Grumman F6F Hellcat, Douglas SBD Dauntless, Bell P-39N Airacobra, North American AT-6D Texan, Lockheed P-38G Lightning *(BETA 1.3)*
+- **Japan:** [Mitsubishi A6M3 Model 32 Hamp](docs/JAP/Aircraft/A6M3_Zero_Hamp/info.md), [Nakajima Ki-43-II Hayabusa (Oscar)](docs/JAP/Aircraft/Ki-43_Hayabusa/info.md), [Kawasaki Ki-61 Hien (Tony)](docs/JAP/Aircraft/Ki-61_Hien/info.md), Kawasaki Ki-45 KAIc Toryu, Nakajima B6N Jill, Mitsubishi G4M2 Betty, [Nakajima Ki-44 Shoki (Tojo)](docs/JAP/Aircraft/Ki-44_Shoki/info.md), Yokosuka D4Y2 Suisei (Judy) *(BETA 1.3)*, Nakajima B5N2 Kate, Aichi D3A2 Val, Nakajima Ki-49 Donryu, Mitsubishi Ki-21-II Sally, Kawanishi H8K2 Emily *(BETA 1.3)*
 
 ### Naval
 - **United States:** CVL Independence, CA Baltimore, CL Cleveland class (incl. Montpelier), DD Cassin Young, T2 Cimarron oiler, Dale tanker
@@ -22,8 +22,7 @@ Install instructions are on the release page. Changes: [CHANGELOG.md](CHANGELOG.
 ## In development (not in the current beta)
 
 ### Aircraft
-- **United States:** Curtiss P-40M Warhawk, Vought F4U-1, Lockheed P-38G Lightning II, Grumman TBF-1 Avenger, North American B-25C/D Mitchell, Consolidated PBY-5 Catalina
-- **Japan:** Nakajima B5N2 Kate, Aichi D3A2 Val, Mitsubishi Ki-21-II Sally, Kawanishi H8K2 Emily
+- **United States:** Curtiss P-40M Warhawk, Vought F4U-1, Grumman TBF-1 Avenger, North American B-25C/D Mitchell, Consolidated PBY-5 Catalina
 
 ### Naval
 - **United States:** CV Saratoga, BB Massachusetts, BB Alabama, submarines

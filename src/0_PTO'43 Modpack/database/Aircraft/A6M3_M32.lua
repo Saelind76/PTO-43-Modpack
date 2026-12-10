@@ -48,7 +48,7 @@ end
 local function A6M3_gun(tbl, name, shells, count, rate, burst, eff_dist)
     tbl.category = CAT_GUN_MOUNT
     tbl.name     = name
-    tbl.supply   = { shells = shells, mixes = {{1}}, count = count }
+    tbl.supply   = { shells = shells, mixes = (#shells == 2) and {{1, 2}} or {{1}}, count = count }
     tbl.gun      = {
         max_burst_length = burst,
         rates            = {rate},
@@ -70,7 +70,7 @@ local function A6M3_gun(tbl, name, shells, count, rate, burst, eff_dist)
     return declare_weapon(tbl)
 end
 local function A6M3_Type97(tbl)   -- 7.7 mm, ~900 rpm synchronized
-    return A6M3_gun(tbl, "PTO_A6M3_Type97_77", {"PTO_77mm_Type97"}, 700, 900, 140, 800)
+    return A6M3_gun(tbl, "PTO_A6M3_Type97_77", {"PTO_77mm_Type97", "PTO_77mm_Type97_INC"}, 700, 900, 140, 800)
 end
 local function A6M3_Type99(tbl)   -- 20 mm, ~490 rpm, 100-round drum
     return A6M3_gun(tbl, "PTO_A6M3_Type99_20", {"PTO_20mm_Type99_HE"}, 100, 490, 50, 800)

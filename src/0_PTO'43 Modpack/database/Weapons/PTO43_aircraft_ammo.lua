@@ -122,7 +122,10 @@ safe_declare_weapon({
     Da1             = 0.0,
     mass            = 0.130,
     round_mass      = 0.250,
-    explosive       = 0.012,
+    explosive       = 0.05417, -- ED rule: payload x 5.417 (was 0.012; ED Hispano HEI filler is 0.010)
+    payload = 0.01, -- real filler [kg]
+    payloadEffect = "Thermal",
+    payloadMaterial = "Tetryl",
     life_time       = 6.0,
     caliber         = 20.0,
     s               = 0.0,
@@ -149,7 +152,10 @@ safe_declare_weapon({
     Da1             = 0.0,
     mass            = 0.608,
     round_mass      = 1.150,
-    explosive       = 0.045,
+    explosive       = 0.243765, -- ED rule: payload x 5.417 (was the bare filler 0.045)
+    payload = 0.045, -- real filler [kg]
+    payloadEffect = "Concussion",
+    payloadMaterial = "TNT",
     life_time       = 8.0,
     caliber         = 37.0,
     s               = 0.0,
@@ -204,7 +210,10 @@ safe_declare_weapon({
     Da1             = 0.0,
     mass            = 0.038,
     round_mass      = 0.085,
-    explosive       = 0.0018,
+    explosive       = 0.0097506, -- ED rule: payload x 5.417 (was the bare filler 0.0018)
+    payload = 0.0018, -- real filler [kg]
+    payloadEffect = "Concussion",
+    payloadMaterial = "PETN",
     life_time       = 5.5,
     caliber         = 12.7,
     s               = 0.0,
@@ -231,7 +240,10 @@ safe_declare_weapon({
     Da1             = 0.0,
     mass            = 0.128,
     round_mass      = 0.200,
-    explosive       = 0.010,
+    explosive       = 0.05417, -- ED rule: payload x 5.417 (was the bare filler 0.01)
+    payload = 0.01, -- real filler [kg]
+    payloadEffect = "Concussion",
+    payloadMaterial = "PETN",
     life_time       = 6.0,
     caliber         = 20.0,
     s               = 0.0,
@@ -258,7 +270,10 @@ safe_declare_weapon({
     Da1             = 0.0,
     mass            = 0.115,
     round_mass      = 0.220,
-    explosive       = 0.009,
+    explosive       = 0.048753, -- ED rule: payload x 5.417 (was the bare filler 0.009)
+    payload = 0.009, -- real filler [kg]
+    payloadEffect = "Concussion",
+    payloadMaterial = "PETN",
     life_time       = 7.0,
     caliber         = 20.0,
     s               = 0.0,
@@ -274,6 +289,46 @@ safe_declare_weapon({
     type_name       = "shell",
 })
 
+-- ------------------------------------------------------------------------------------------------------------
+-- Incendiary rifle-calibre rounds (2026-12-03). ED models incendiary/explosive effect as `explosive`
+-- = real filler x 5.417 (ED .303 B Mk6z and 7.92 P.m.K.: 0.5 g -> 0.0027085). Belts mix them with ball/AP.
+-- ------------------------------------------------------------------------------------------------------------
+local function rifle_inc(name, user_name, caliber, mass, round_mass, v0, cx, k1)
+    return safe_declare_weapon({
+        category        = CAT_SHELLS,
+        name            = name,
+        user_name       = user_name,
+        model_name      = "pula",
+        v0              = v0,
+        Dv0             = 0.0082,
+        Da0             = 0.0004,
+        Da1             = 0.0,
+        mass            = mass,
+        round_mass      = round_mass,
+        explosive       = 0.0027085,   -- ED rule: payload x 5.417
+        payload         = 0.0005,      -- ~0.5 g incendiary filler
+        payloadEffect   = "Thermal",
+        payloadMaterial = "Phosphor",
+        piercing_mass   = mass,
+        life_time       = 4.5,
+        caliber         = caliber,
+        s               = 0.0,
+        j               = 0.0,
+        l               = 0.0,
+        charTime        = 0,
+        cx              = cx,
+        k1              = k1,
+        tracer_off      = -1,
+        tracer_on       = 0,
+        cartridge       = 0,
+        cartridge_mass  = 0,
+        type_name       = "shell",
+    })
+end
+rifle_inc("PTO_77mm_Type97_INC", _("7.7mm Type 92 incendiary"), 7.7, 0.0105, 0.024, 730.0, {1.0, 0.912, 0.70, 0.25, 1.80}, 4.8e-08)
+rifle_inc("PTO_3006_M1_INC", _(".30-06 M1 incendiary"), 7.62, 0.0094, 0.024, 850.0, {1.0, 0.62, 0.65, 0.175, 1.8}, 2.3e-08)
+rifle_inc("Ki45_792_Type98_INC", _("7.92mm Type 98 incendiary"), 7.92, 0.0102, 0.024, 760.0, {0.5, 0.61, 0.70, 0.12, 1.6}, 6.0e-08)
+
 -- Ki-45 KAIc Toryu Shells (37mm Ho-203 HE & 7.92mm Type 98 Flexible MG)
 safe_declare_weapon({
     category             = CAT_SHELLS,
@@ -283,7 +338,10 @@ safe_declare_weapon({
     mass                 = 0.475,
     round_mass           = 0.940,
     cartridge_mass       = 0.465,
-    explosive            = 0.040,
+    explosive            = 0.21668, -- ED rule: payload x 5.417 (was the bare filler 0.04)
+    payload = 0.04, -- real filler [kg]
+    payloadEffect = "Concussion",
+    payloadMaterial = "TNT",
     v0                   = 570.0,
     Dv0                  = 0.0080,
     Da0                  = 0.0006,

@@ -1,0 +1,17 @@
+[PTO'43] Aichi D3A2 Val - standalone AI mod, version 1.0 (test build, 2026-12-03)
+
+Role: IJN carrier dive bomber. Flown by the DCS AI only.
+Install: copy "Mods\aircraft\Aichi D3A2 Val" into Saved Games\DCS\Mods\aircraft\.
+Unit type in the mission editor: d3a2  (country: Japan).
+
+Contents
+  entry.lua             plugin declaration and folder mounts
+  d3a2.lua              aircraft definition (SFM from DCS_WWII_SFM_Master_Suite v2.61, SFM v2.6 rules)
+  PTO43SA_weapons.lua   Japanese shells, bombs and Type 91 torpedo (stock DCS bomb/torpedo shapes)
+  Shapes\              d3a2.edm, collision, X-Ray, propeller blade for the blur disc
+  Textures\d3a2\        airframe textures (PNG)
+  Liveries\d3a2\        2 liveries
+  ImagesGUI\d3a2.png     mission editor picture
+
+3D model: Emmanuel Baranger (FlightGear Aichi-D3A, GPL v2). EDM conversion, textures and DCS integration: Team PTO'43.
+Weapons need the free "World War II AI Units" content (stock SC50, SC-250L2, SC-500L2 and LT_F_5B shapes).

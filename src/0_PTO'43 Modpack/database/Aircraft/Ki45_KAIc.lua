@@ -52,7 +52,7 @@ local function Ki45_Ho3(tbl)    -- 20 mm, 100 rounds, ~400 rpm
     return Ki45_gun(tbl, "Ki45_Ho3", {"PTO_20mm_Ho5_HE"}, {{1}}, 100, 400, 50, 900, false)  -- Japanese 20 mm round from the [PTO'43] core
 end
 local function Ki45_Type98(tbl) -- 7.92 mm flexible, 75-round drums (~675 rounds), ~1000 rpm
-    return Ki45_gun(tbl, "Ki45_Type98", {"Ki45_792_Type98_T", "Ki45_792_Type98_AP"}, {{1, 2, 2}}, 675, 1000, 75, 600, false)  -- aim comes from the turret block
+    return Ki45_gun(tbl, "Ki45_Type98", {"Ki45_792_Type98_T", "Ki45_792_Type98_AP", "Ki45_792_Type98_INC"}, {{1, 2, 3, 2}}, 675, 1000, 75, 600, false)  -- aim comes from the turret block
 end
 
 Ki45_KAIc = {

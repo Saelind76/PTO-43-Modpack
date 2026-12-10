@@ -1,0 +1,17 @@
+[PTO'43] Kawanishi H8K2 Emily - standalone AI mod, version 1.0 (test build, 2026-12-03)
+
+Role: IJN four-engine flying boat (patrol, torpedo and level bombing). Flown by the DCS AI only.
+Install: copy "Mods\aircraft\Kawanishi H8K2 Emily" into Saved Games\DCS\Mods\aircraft\.
+Unit type in the mission editor: h8k2  (country: Japan).
+
+Contents
+  entry.lua             plugin declaration and folder mounts
+  h8k2.lua              aircraft definition (SFM from DCS_WWII_SFM_Master_Suite v2.61, SFM v2.6 rules)
+  PTO43SA_weapons.lua   Japanese shells, bombs and Type 91 torpedo (stock DCS bomb/torpedo shapes)
+  Shapes\              h8k2.edm, collision, propeller blade for the blur disc
+  Textures\h8k2\        airframe textures (PNG)
+  Liveries\h8k2\        2 liveries
+  ImagesGUI\h8k2.png     mission editor picture
+
+3D model: H8K OBJ model (2015, author to be confirmed before publishing). EDM conversion, textures and DCS integration: Team PTO'43.
+Weapons need the free "World War II AI Units" content (stock SC50, SC-250L2, SC-500L2 and LT_F_5B shapes).

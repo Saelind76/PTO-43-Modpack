@@ -13,7 +13,7 @@ local WSTYPE_PLACEHOLDER = WSTYPE_PLACEHOLDER or 0
 local function d4y2_mount(tbl, name, count, rate, burst, aft)
     tbl.category = CAT_GUN_MOUNT
     tbl.name     = name
-    tbl.supply   = { shells = {"PTO_77mm_Type97"}, mixes = {{1}}, count = count }
+    tbl.supply   = { shells = {"PTO_77mm_Type97", "PTO_77mm_Type97_INC"}, mixes = {{1, 2}}, count = count }
     tbl.gun      = { max_burst_length = burst, rates = {rate}, recoil_coeff = 1.0, barrels_count = 1 }
     tbl.ejector_pos             = {0.0, -0.1, 0.0}
     tbl.ejector_dir             = {0, -1, 0}

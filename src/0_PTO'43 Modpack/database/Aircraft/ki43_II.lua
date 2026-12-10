@@ -23,7 +23,10 @@ declare_weapon({
     Da1         = 0.0,
     mass        = 0.038,
     round_mass  = 0.085,
-    explosive   = 0.0018,
+    explosive   = 0.0097506, -- ED rule: payload x 5.417 (was the bare filler 0.0018)
+    payload = 0.0018, -- real filler [kg]
+    payloadEffect = "Concussion",
+    payloadMaterial = "PETN",
     life_time   = 5.5,
     caliber     = 12.7,
     s = 0.0, j = 0.0, l = 0.0, charTime = 0,

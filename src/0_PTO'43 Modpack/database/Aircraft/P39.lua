@@ -30,7 +30,10 @@ safe_declare_weapon({
     mass           = 0.608,
     round_mass     = 1.150,
     cartridge_mass = 0.542,
-    explosive      = 0.045,
+    explosive      = 0.243765, -- ED rule: payload x 5.417 (was the bare filler 0.045)
+    payload = 0.045, -- real filler [kg]
+    payloadEffect = "Concussion",
+    payloadMaterial = "TNT",
     v0             = 610.0,
     Dv0            = 0.0080,
     Da0            = 0.0006,
