@@ -408,9 +408,9 @@ SFM_Data = {
         Nu_2                  = 0.0009, -- Helical tip Mach shock loss coefficient
         -- SFM v2.6 2026-12-02: sustituye la calibracion AI-CAL anterior (recortes de potencia y Cx0). Ver claude/sfm-ia-auditoria-estilo-ed.md
         -- AI-TKO 2026-11-28: prioridad despegue: 55 % de la potencia original 1320000 (antes 501600)
-        N_indic_0             = 675238, -- SFM v2.6 2026-12-02: P 1770 CV x 21,536 / 42.1 L (antes recorte de IA)
-        N_fr_0                = 0.0475, -- SFM v2.6: ED x N/1023040
-        N_fr_1                = 0.0132, -- SFM v2.6: ED x N/1023040
+        N_indic_0             = 1302000, -- FIX v1.4: [W] Kasei 25 1770 CV de la hoja v2.7 (antes 675238, la mitad)
+        N_fr_0                = 0.0916, -- FIX v1.4: 0.072 x N_indic_0 / 1023040
+        N_fr_1                = 0.0255, -- FIX v1.4: 0.020 x N_indic_0 / 1023040
         P_oil                 = 495438, -- [Pa] Engine oil operating pressure
         k_oil                 = 0.00004, -- Oil viscosity shearing resistance
         k_piston              = 3000, -- IMEP piston velocity scaler
@@ -440,6 +440,7 @@ SFM_Data = {
         -- 1. NOSE & FORWARD COMPARTMENTS
         -- =====================================================================
         ["NOSE_BOTTOM"] = {
+            args = {-1},
             critical_damage = 7.0,
             damage_boundary = 0.20,
             droppable = false,
@@ -451,12 +452,14 @@ SFM_Data = {
             },
         },
         ["NOSE_LEFT_SIDE"] = {
+            args = {-1},
             critical_damage = 6.0,
             damage_boundary = 0.20,
             droppable = false,
             construction = { durability = 2.0, skin = "Aluminum", thickness = 0.0010 },
         },
         ["NOSE_RIGHT_SIDE"] = {
+            args = {-1},
             critical_damage = 6.0,
             damage_boundary = 0.20,
             droppable = false,
@@ -467,6 +470,7 @@ SFM_Data = {
         -- 2. FLIGHT DECK, FUSELAGE STATIONS & DORSAL DOME
         -- =====================================================================
         ["COCKPIT"] = {
+            args = {-1},
             critical_damage = 5.5,
             damage_boundary = 0.25,
             droppable = false,
@@ -478,6 +482,7 @@ SFM_Data = {
             },
         },
         ["CABIN_LEFT_SIDE"] = {
+            args = {-1},
             critical_damage = 12.0,
             damage_boundary = 0.25,
             droppable = false,
@@ -489,6 +494,7 @@ SFM_Data = {
             },
         },
         ["CABIN_RIGHT_SIDE"] = {
+            args = {-1},
             critical_damage = 12.0,
             damage_boundary = 0.25,
             droppable = false,
@@ -496,6 +502,7 @@ SFM_Data = {
             children = { "WING_R_IN" },
         },
         ["FUSELAGE_TOP"] = {
+            args = {-1},
             critical_damage = 5.0,
             damage_boundary = 0.25,
             droppable = false,
@@ -506,6 +513,7 @@ SFM_Data = {
             },
         },
         ["FUSELAGE_BOTTOM"] = {
+            args = {-1},
             critical_damage = 16.0,
             damage_boundary = 0.25,
             droppable = false,
@@ -528,6 +536,7 @@ SFM_Data = {
         -- 3. PORT POWERPLANT & NACELLE (MITSUBISHI KASEI 25 #0, Z = -2.85m)
         -- =====================================================================
         ["ENGINE_L"] = {
+            args = {-1},
             critical_damage = 8.5,
             damage_boundary = 0.10,
             droppable = false,
@@ -546,11 +555,13 @@ SFM_Data = {
             },
         },
         ["ROTOR_L"] = {
+            args = {-1},
             critical_damage = 3.0,
             droppable = true,
             construction = { durability = 1.8, skin = "Steel", thickness = 0.0040, spar = "Rod" },
         },
         ["MTG_L"] = {
+            args = {-1},
             critical_damage = 8.0,
             damage_boundary = 0.20,
             droppable = false,
@@ -558,6 +569,7 @@ SFM_Data = {
             children = { "ENGINE_L", "MTG_L_BOTTOM" },
         },
         ["MTG_L_BOTTOM"] = {
+            args = {-1},
             critical_damage = 7.5,
             damage_boundary = 0.20,
             droppable = false,
@@ -573,6 +585,7 @@ SFM_Data = {
         -- 4. STARBOARD POWERPLANT & NACELLE (MITSUBISHI KASEI 25 #1, Z = +2.85m)
         -- =====================================================================
         ["ENGINE_R"] = {
+            args = {-1},
             critical_damage = 8.5,
             damage_boundary = 0.10,
             droppable = false,
@@ -591,11 +604,13 @@ SFM_Data = {
             },
         },
         ["ROTOR_R"] = {
+            args = {-1},
             critical_damage = 3.0,
             droppable = true,
             construction = { durability = 1.8, skin = "Steel", thickness = 0.0040, spar = "Rod" },
         },
         ["MTG_R"] = {
+            args = {-1},
             critical_damage = 8.0,
             damage_boundary = 0.20,
             droppable = false,
@@ -603,6 +618,7 @@ SFM_Data = {
             children = { "ENGINE_R", "MTG_R_BOTTOM" },
         },
         ["MTG_R_BOTTOM"] = {
+            args = {-1},
             critical_damage = 7.5,
             damage_boundary = 0.20,
             droppable = false,
@@ -618,6 +634,7 @@ SFM_Data = {
         -- 5. PORT (LEFT) WING & CONTROL SURFACES
         -- =====================================================================
         ["WING_L_IN"] = {
+            args = {-1},
             critical_damage = 14.0,
             damage_boundary = 0.15,
             droppable = true,
@@ -637,6 +654,7 @@ SFM_Data = {
             },
         },
         ["WING_L_CENTER"] = {
+            args = {-1},
             critical_damage = 11.0,
             damage_boundary = 0.15,
             droppable = true,
@@ -654,6 +672,7 @@ SFM_Data = {
             },
         },
         ["WING_L_OUT"] = {
+            args = {-1},
             critical_damage = 7.0,
             damage_boundary = 0.15,
             droppable = true,
@@ -664,12 +683,14 @@ SFM_Data = {
             },
         },
         ["AILERON_L"] = {
+            args = {-1},
             critical_damage = 2.5,
             damage_boundary = 0.50,
             droppable = true,
             construction = { durability = 1.0, skin = "Fabric", thickness = 0.0006, spar = "Truss" },
         },
         ["FLAP_L"] = {
+            args = {-1},
             critical_damage = 3.5,
             damage_boundary = 0.50,
             droppable = false,
@@ -680,6 +701,7 @@ SFM_Data = {
         -- 6. STARBOARD (RIGHT) WING & CONTROL SURFACES
         -- =====================================================================
         ["WING_R_IN"] = {
+            args = {-1},
             critical_damage = 14.0,
             damage_boundary = 0.15,
             droppable = true,
@@ -699,6 +721,7 @@ SFM_Data = {
             },
         },
         ["WING_R_CENTER"] = {
+            args = {-1},
             critical_damage = 11.0,
             damage_boundary = 0.15,
             droppable = true,
@@ -716,6 +739,7 @@ SFM_Data = {
             },
         },
         ["WING_R_OUT"] = {
+            args = {-1},
             critical_damage = 7.0,
             damage_boundary = 0.15,
             droppable = true,
@@ -726,12 +750,14 @@ SFM_Data = {
             },
         },
         ["AILERON_R"] = {
+            args = {-1},
             critical_damage = 2.5,
             damage_boundary = 0.50,
             droppable = true,
             construction = { durability = 1.0, skin = "Fabric", thickness = 0.0006, spar = "Truss" },
         },
         ["FLAP_R"] = {
+            args = {-1},
             critical_damage = 3.5,
             damage_boundary = 0.50,
             droppable = false,
@@ -742,6 +768,7 @@ SFM_Data = {
         -- 7. TAIL SECTION & EMPENNAGE
         -- =====================================================================
         ["TAIL_LEFT_SIDE"] = {
+            args = {-1},
             critical_damage = 8.0,
             damage_boundary = 0.20,
             droppable = false,
@@ -749,12 +776,14 @@ SFM_Data = {
             children = { "TAIL" },
         },
         ["TAIL_RIGHT_SIDE"] = {
+            args = {-1},
             critical_damage = 8.0,
             damage_boundary = 0.20,
             droppable = false,
             construction = { durability = 2.2, skin = "Aluminum", thickness = 0.0010 },
         },
         ["TAIL"] = {
+            args = {-1},
             critical_damage = 11.0,
             damage_boundary = 0.20,
             droppable = true,
@@ -766,6 +795,7 @@ SFM_Data = {
             },
         },
         ["FIN_L_BOTTOM"] = {
+            args = {-1},
             critical_damage = 7.0,
             damage_boundary = 0.20,
             droppable = true,
@@ -776,6 +806,7 @@ SFM_Data = {
             },
         },
         ["FIN_L_TOP"] = {
+            args = {-1},
             critical_damage = 5.0,
             damage_boundary = 0.20,
             droppable = true,
@@ -786,12 +817,14 @@ SFM_Data = {
             },
         },
         ["RUDDER"] = {
+            args = {-1},
             critical_damage = 3.5,
             damage_boundary = 0.50,
             droppable = true,
             construction = { durability = 1.0, skin = "Fabric", thickness = 0.0005 },
         },
         ["STABILIZER_L_IN"] = {
+            args = {-1},
             critical_damage = 7.0,
             damage_boundary = 0.20,
             droppable = true,
@@ -802,18 +835,21 @@ SFM_Data = {
             },
         },
         ["STABILIZER_L_OUT"] = {
+            args = {-1},
             critical_damage = 5.0,
             damage_boundary = 0.20,
             droppable = true,
             construction = { durability = 1.8, skin = "Aluminum", thickness = 0.0008, spar = "FlangeBeam" },
         },
         ["ELEVATOR_L"] = {
+            args = {-1},
             critical_damage = 3.0,
             damage_boundary = 0.50,
             droppable = true,
             construction = { durability = 1.0, skin = "Fabric", thickness = 0.0005 },
         },
         ["STABILIZER_R_IN"] = {
+            args = {-1},
             critical_damage = 7.0,
             damage_boundary = 0.20,
             droppable = true,
@@ -824,12 +860,14 @@ SFM_Data = {
             },
         },
         ["STABILIZER_R_OUT"] = {
+            args = {-1},
             critical_damage = 5.0,
             damage_boundary = 0.20,
             droppable = true,
             construction = { durability = 1.8, skin = "Aluminum", thickness = 0.0008, spar = "FlangeBeam" },
         },
         ["ELEVATOR_R"] = {
+            args = {-1},
             critical_damage = 3.0,
             damage_boundary = 0.50,
             droppable = true,
@@ -840,6 +878,7 @@ SFM_Data = {
         -- 8. UNDERCARRIAGE
         -- =====================================================================
         ["WHEEL_L"] = {
+            args = {-1},
             critical_damage = 5.0,
             damage_boundary = 1.0,
             droppable = false,
@@ -847,6 +886,7 @@ SFM_Data = {
             construction = { durability = 2.5, skin = "Steel", thickness = 0.0050, spar = "Rod" },
         },
         ["WHEEL_R"] = {
+            args = {-1},
             critical_damage = 5.0,
             damage_boundary = 1.0,
             droppable = false,

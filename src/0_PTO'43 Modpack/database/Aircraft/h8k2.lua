@@ -84,8 +84,8 @@ H_max                   = 8760, -- [m] Service ceiling
 Mach_max                = 0.69, -- Maximum permissible dive Mach limit
 
 -- Static Thrust Ratings for AI & Catapult Calculation (Froude Momentum T0 in kgf)
-thrust_sum_max          = 3893, -- [kgf] Maximum military static thrust for AI & catapult calculation
-thrust_sum_ab           = 3893, -- [kgf] Identical to thrust_sum_max (no afterburner)
+thrust_sum_max          = 6134, -- [kgf] Maximum military static thrust for AI & catapult calculation
+thrust_sum_ab           = 6134, -- [kgf] Identical to thrust_sum_max (no afterburner)
 
 CAS_min                 = 38.1, -- [m/s] Minimum safe calibrated airspeed
 Ny_min                  = -1.5, -- Minimum allowable G factor
@@ -238,8 +238,8 @@ SFM_Data = {
 
         -- Drag & high-lift coefficients
         cx_gear     = 0.0000, -- Landing gear parasite drag increment
-        cx_flap     = 0.0353, -- Landing flaps parasite drag increment
-        cy_flap     = 0.4385, -- Landing flaps maximum lift increment
+        cx_flap     = 0.0500, -- FIX v1.4: antes 0.0353 (flaps grandes del H8K2, resistencia como el resto del pack)
+        cy_flap     = 0.5500, -- FIX v1.4: antes 0.4385 (el Emily pesado no sustentaba a 105 kn)
         cx_brk      = 0.0000, -- Airbrake / dive flap parasite drag increment
 
         table_data = {
@@ -301,18 +301,20 @@ SFM_Data = {
         cefor                 = 0.37, -- [kg/s] WEP fuel consumption parameter
 
         -- Thrust Table (Mach vs Available Thrust Pmax/Pfor in Newtons)
+        -- FIX v1.4: la tabla seguia escalada al N_indic_0 antiguo (la mitad). Reescalada x1.5753
+        -- con el mismo criterio T ~ (A*P^2)^(1/3) que Jill/Betty/Ki-49: 15040 N por motor.
         table_data = {
             --      M     Pmax (N)   
-            [1]  = {0.00, 9547.5}, -- Static Takeoff Thrust
-            [2]  = {0.08, 9078.7}, -- Takeoff Roll
-            [3]  = {0.15, 8592.7}, -- Climb Accel
-            [4]  = {0.24, 8000.8}, -- Combat Climb
-            [5]  = {0.34, 7399.3}, -- Fast Cruise
-            [6]  = {0.44, 6807.3}, -- Near Vne
-            [7]  = {0.55, 6282.2}, -- High Speed Dive
-            [8]  = {0.65, 5929.0}, -- Dive Compressibility
-            [9]  = {0.75, 5699.8}, -- Transonic Buffeting
-            [10] = {0.85, 4516.0}, -- Propeller Windmilling Limit
+            [1]  = {0.00, 15040.0}, -- Static Takeoff Thrust
+            [2]  = {0.08, 14301.5}, -- Takeoff Roll
+            [3]  = {0.15, 13535.9}, -- Climb Accel
+            [4]  = {0.24, 12603.5}, -- Combat Climb
+            [5]  = {0.34, 11656.0}, -- Fast Cruise
+            [6]  = {0.44, 10723.4}, -- Near Vne
+            [7]  = {0.55, 9896.2}, -- High Speed Dive
+            [8]  = {0.65, 9339.8}, -- Dive Compressibility
+            [9]  = {0.75, 8978.8}, -- Transonic Buffeting
+            [10] = {0.85, 7114.0}, -- Propeller Windmilling Limit
         }, -- end of engine table_data
 
         -- Cooling, Friction & Governor Dynamics

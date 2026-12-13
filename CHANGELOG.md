@@ -18,7 +18,7 @@ From 1.1 on, releases are full packages. Older hotfixes are cumulative on top of
 - **Lockheed P-38G Lightning** (`P-38G`): 5 liveries.
 - **Nakajima B5N2 Kate** (`b5n2`): 2 liveries, Type 91 torpedo and Japanese bombs.
 - **Aichi D3A2 Val** (`d3a2`): 2 liveries.
-- **Nakajima Ki-49-II Donryu** (`ki49_donryu`): 1 livery.
+- ~~Nakajima Ki-49-II Donryu~~ (`ki49_donryu`): **removed from the release**, the model is not finished. It will come back in a later version.
 - **Mitsubishi Ki-21-II Sally** (`ki21_sally`, standalone V4.0.0): 1 livery.
 - **Kawanishi H8K2 Emily** (`h8k2`): 2 liveries.
 - Kate, Val and Emily ordnance now loads from `database/Weapons/PTO43SA_weapons.lua` (guarded, `PTO43SA_` names).
@@ -34,8 +34,19 @@ From 1.1 on, releases are full packages. Older hotfixes are cumulative on top of
 ### Weapons
 - **12.7 mm (.50 cal and Ho-103):** the bullets had twice the drag of ED's .50 and fell short. They now use ED's drag. Hit rates in the test: F6F 24 %, Ki-43 26 %, F4F 13 % (ED P-51D: 11 %).
 
+### Bug fixes
+- **B6N1 Jill, D4Y2 Judy:** could not take off from a carrier. The invalid `"Runway"` entry in `LandRWCategories` / `TakeOffRWCategories` is gone.
+- **Engine power:** B6N1 Jill, G4M2 Betty, Ki-21 Sally and D4Y2 Judy were producing about half their real power (the v2.6 `N_indic_0` formula). They now use the real power in watts (`hp x 735.5`): Jill and Betty 1,302,000 W, Sally 1,120,000 W, Judy 1,013,000 W, with friction scaled to match.
+- **H8K2 Emily:** thrust table rescaled to the real engine power (15,040 N per engine, `thrust_sum_max` 6134 kgf) and larger flap lift (`cy_flap` 0.55). At full fuel it weighs 30.6 t and needs about 1.4 km of runway; use 50-60 % fuel on short runways.
+- **Betty, Sally:** damage parts with `args = {-1}`, so flaps no longer turn transparent.
+- **SBD Dauntless:** carrier take-off and landing categories added; the nose gap between cowling and fuselage and the hole in the belly are closed in the new model.
+- **D4Y2 Judy:** blurred propeller (`d4y2_blade.FBX` and a `PROP_LOCATOR_0` in the model).
+- **Zuikaku / Shokaku:** aircraft no longer cross the island when taking off. One take-off lane, ten rows.
+- **B6N1 Jill:** texture warning in the log fixed in the three Weathered liveries.
+- **F4F Wildcat:** liveries reduced to "1943 VC-39" and a new Grey on the current model's UV.
+- **Ki-49 Donryu:** removed from the release (see above).
+
 ### Known issues
-- **Ki-49 Donryu:** no mission editor picture (`ki49_donryu.png` never existed in the standalone).
 - **P-39:** 10 % slow at altitude.
 - **AI climb** is 13–60 % faster than the historical figures (ED's own P-51D AI is about 30 % faster too).
 - **F6F:** in equal-start dogfights it does not open fire on the Ki-43. Under investigation.

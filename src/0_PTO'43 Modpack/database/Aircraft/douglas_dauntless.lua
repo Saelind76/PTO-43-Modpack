@@ -455,6 +455,17 @@ crew_size = 2,
 	
 	------------------------------------------------------------------
 	
+    -- FIX v1.4: el SBD es un bombardero en picado embarcado; faltaban por completo las
+    -- categorias de cubierta, por eso no podia despegar ni apontar en portaaviones.
+    LandRWCategories = {
+        [1] = { Name = "AircraftCarrier" },
+        [2] = { Name = "AircraftCarrier With Arresting Gear" },
+    },
+    TakeOffRWCategories = {
+        [1] = { Name = "AircraftCarrier" },
+        [2] = { Name = "AircraftCarrier With Catapult" },
+    },
+
 	Tasks = {			
 			aircraft_task(GroundAttack),
 			aircraft_task(CAS),

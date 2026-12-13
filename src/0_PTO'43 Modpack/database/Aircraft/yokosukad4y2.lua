@@ -36,6 +36,9 @@ yokosukad4y2 = {
     Rate        = 40,
     Shape       = "yokosukad4y2",          -- Shapes/aircraft/yokosukad4y2.edm
     XRayShape   = "yokosukad4y2_X-Ray",
+    propellorShapeType  = "3ARG_PROC_BLUR",   -- blur drawn on PROP_LOCATOR_0 of the EDM
+    propellorShapeName  = "d4y2_blade.FBX",   -- one blade, +Y radial
+    propellorShapeBlurX = 1.0,
     shape_table_data = {
         {
             file = "yokosukad4y2", life = 15, vis = 3, desrt = "genF-oblomoki", fire = {300, 2},
@@ -48,15 +51,15 @@ yokosukad4y2 = {
     attribute   = {wsType_Air, wsType_Airplane, wsType_Intruder, WSTYPE_PLACEHOLDER, "Strategic bombers"},
     Categories  = {},
     Countries   = {"Japan"},
+    -- FIX v1.4: "Runway" no es una categoria de pista de barco valida en DCS; invalidaba la
+    -- lista y el Judy no podia despegar de cubierta. Mismo arreglo que el B6N1 Jill.
     LandRWCategories = {
         [1] = { Name = "AircraftCarrier" },
         [2] = { Name = "AircraftCarrier With Arresting Gear" },
-        [3] = { Name = "Runway" },
     },
     TakeOffRWCategories = {
         [1] = { Name = "AircraftCarrier" },
         [2] = { Name = "AircraftCarrier With Catapult" },
-        [3] = { Name = "Runway" },
     },
 
 -- ------------------------------------------------------------------------------------------------------------
@@ -286,9 +289,9 @@ SFM_Data = {
         Nu_1                  = 0.89, -- Propeller advance ratio (J) decay coefficient
         Nu_2                  = 0.0009, -- Helical tip Mach shock loss coefficient
         -- SFM v2.6 2026-12-02: sustituye la calibracion AI-CAL anterior (recortes de potencia y Cx0). Ver claude/sfm-ia-auditoria-estilo-ed.md
-        N_indic_0             = 652433, -- SFM v2.6 2026-12-02: P 1377 CV x 21,536 / 33.9 L (antes recorte de IA)
-        N_fr_0                = 0.0459, -- SFM v2.6: ED x N/1023040
-        N_fr_1                = 0.0128, -- SFM v2.6: ED x N/1023040
+        N_indic_0             = 1013000, -- FIX v1.4: [W] Atsuta 32 1377 CV de la hoja v2.7 (antes 652433, la mitad)
+        N_fr_0                = 0.0713, -- FIX v1.4: 0.072 x N_indic_0 / 1023040
+        N_fr_1                = 0.0198, -- FIX v1.4: 0.020 x N_indic_0 / 1023040
         P_oil                 = 495438, -- [Pa] Engine oil operating pressure
         k_oil                 = 0.00004, -- Oil viscosity shearing resistance
         k_piston              = 3000, -- IMEP piston velocity scaler

@@ -372,9 +372,9 @@ ki21_sally = {
             Nu_0                  = 1.20,   -- Master Suite v2.6
             Nu_1                  = 0.87,
             Nu_2                  = 0.0010,
-            N_indic_0             = 572930, -- SFM v2.6: 1120000 W x 21.536 / 42.1 L (Ha-101 1502 HP)
-            N_fr_0                = 0.0403, -- SFM v2.6: 0.072 x N_indic_0 / 1023040
-            N_fr_1                = 0.0112, -- SFM v2.6: 0.020 x N_indic_0 / 1023040
+            N_indic_0             = 1120000, -- FIX v1.4: [W] Ha-101 1502 HP de la hoja v2.7 (antes 572930, la mitad)
+            N_fr_0                = 0.0788, -- FIX v1.4: 0.072 x N_indic_0 / 1023040
+            N_fr_1                = 0.0219, -- FIX v1.4: 0.020 x N_indic_0 / 1023040
             P_oil                 = 495438,
             k_oil                 = 0.00004,
             k_piston              = 3000,
@@ -396,6 +396,7 @@ ki21_sally = {
     Damage = verbose_to_dmg_properties({
         -- 1. Nose & Bombardier/Gunner Compartment
         ["NOSE_BOTTOM"] = {
+            args = {-1},
             critical_damage = 7.0,
             damage_boundary = 0.20,
             droppable = false,
@@ -407,12 +408,14 @@ ki21_sally = {
             },
         },
         ["NOSE_LEFT_SIDE"] = {
+            args = {-1},
             critical_damage = 6.0,
             damage_boundary = 0.20,
             droppable = false,
             construction = {durability = 2.0, skin = "Aluminum", thickness = 0.0010},
         },
         ["NOSE_RIGHT_SIDE"] = {
+            args = {-1},
             critical_damage = 6.0,
             damage_boundary = 0.20,
             droppable = false,
@@ -421,6 +424,7 @@ ki21_sally = {
 
         -- 2. Flight Deck, Fuselage & Dorsal Turret
         ["COCKPIT"] = {
+            args = {-1},
             critical_damage = 5.5,
             damage_boundary = 0.25,
             droppable = false,
@@ -434,6 +438,7 @@ ki21_sally = {
             },
         },
         ["CABIN_LEFT_SIDE"] = {
+            args = {-1},
             critical_damage = 12.0,
             damage_boundary = 0.25,
             droppable = false,
@@ -445,6 +450,7 @@ ki21_sally = {
             },
         },
         ["CABIN_RIGHT_SIDE"] = {
+            args = {-1},
             critical_damage = 12.0,
             damage_boundary = 0.25,
             droppable = false,
@@ -452,6 +458,7 @@ ki21_sally = {
             children = {"WING_R_IN"},
         },
         ["FUSELAGE_BOTTOM"] = {
+            args = {-1},
             critical_damage = 16.0,
             damage_boundary = 0.25,
             droppable = false,
@@ -470,6 +477,7 @@ ki21_sally = {
             },
         },
         ["FUSELAGE_TOP"] = {
+            args = {-1},
             critical_damage = 4.5,
             damage_boundary = 0.25,
             droppable = false,
@@ -482,6 +490,7 @@ ki21_sally = {
 
         -- 3. Port Powerplant & Nacelle (Ha-101 #0)
         ["ENGINE_L"] = {
+            args = {-1},
             critical_damage = 8.5,
             damage_boundary = 0.10,
             droppable = false,
@@ -500,11 +509,13 @@ ki21_sally = {
             },
         },
         ["ROTOR_L"] = {
+            args = {-1},
             critical_damage = 3.0,
             droppable = true,
             construction = {durability = 1.8, skin = "Steel", thickness = 0.0040, spar = "Rod"},
         },
         ["MTG_L"] = {
+            args = {-1},
             critical_damage = 8.0,
             damage_boundary = 0.20,
             droppable = false,
@@ -512,6 +523,7 @@ ki21_sally = {
             children = {"ENGINE_L", "MTG_L_BOTTOM"},
         },
         ["MTG_L_BOTTOM"] = {
+            args = {-1},
             critical_damage = 7.5,
             damage_boundary = 0.20,
             droppable = false,
@@ -525,6 +537,7 @@ ki21_sally = {
 
         -- 4. Starboard Powerplant & Nacelle (Ha-101 #1)
         ["ENGINE_R"] = {
+            args = {-1},
             critical_damage = 8.5,
             damage_boundary = 0.10,
             droppable = false,
@@ -543,11 +556,13 @@ ki21_sally = {
             },
         },
         ["ROTOR_R"] = {
+            args = {-1},
             critical_damage = 3.0,
             droppable = true,
             construction = {durability = 1.8, skin = "Steel", thickness = 0.0040, spar = "Rod"},
         },
         ["MTG_R"] = {
+            args = {-1},
             critical_damage = 8.0,
             damage_boundary = 0.20,
             droppable = false,
@@ -555,6 +570,7 @@ ki21_sally = {
             children = {"ENGINE_R", "MTG_R_BOTTOM"},
         },
         ["MTG_R_BOTTOM"] = {
+            args = {-1},
             critical_damage = 7.5,
             damage_boundary = 0.20,
             droppable = false,
@@ -568,6 +584,7 @@ ki21_sally = {
 
         -- 5. Port Wing & Control Surfaces
         ["WING_L_IN"] = {
+            args = {-1},
             critical_damage = 14.0,
             damage_boundary = 0.15,
             droppable = true,
@@ -587,6 +604,7 @@ ki21_sally = {
             },
         },
         ["WING_L_CENTER"] = {
+            args = {-1},
             critical_damage = 11.0,
             damage_boundary = 0.15,
             droppable = true,
@@ -604,6 +622,7 @@ ki21_sally = {
             },
         },
         ["WING_L_OUT"] = {
+            args = {-1},
             critical_damage = 7.0,
             damage_boundary = 0.15,
             droppable = true,
@@ -614,12 +633,14 @@ ki21_sally = {
             },
         },
         ["AILERON_L"] = {
+            args = {-1},
             critical_damage = 2.5,
             damage_boundary = 0.50,
             droppable = true,
             construction = {durability = 1.0, skin = "Fabric", thickness = 0.0006, spar = "Truss"},
         },
         ["FLAP_L"] = {
+            args = {-1},
             critical_damage = 3.5,
             damage_boundary = 0.50,
             droppable = false,
@@ -628,6 +649,7 @@ ki21_sally = {
 
         -- 6. Starboard Wing & Control Surfaces
         ["WING_R_IN"] = {
+            args = {-1},
             critical_damage = 14.0,
             damage_boundary = 0.15,
             droppable = true,
@@ -647,6 +669,7 @@ ki21_sally = {
             },
         },
         ["WING_R_CENTER"] = {
+            args = {-1},
             critical_damage = 11.0,
             damage_boundary = 0.15,
             droppable = true,
@@ -664,6 +687,7 @@ ki21_sally = {
             },
         },
         ["WING_R_OUT"] = {
+            args = {-1},
             critical_damage = 7.0,
             damage_boundary = 0.15,
             droppable = true,
@@ -674,12 +698,14 @@ ki21_sally = {
             },
         },
         ["AILERON_R"] = {
+            args = {-1},
             critical_damage = 2.5,
             damage_boundary = 0.50,
             droppable = true,
             construction = {durability = 1.0, skin = "Fabric", thickness = 0.0006, spar = "Truss"},
         },
         ["FLAP_R"] = {
+            args = {-1},
             critical_damage = 3.5,
             damage_boundary = 0.50,
             droppable = false,
@@ -688,6 +714,7 @@ ki21_sally = {
 
         -- 7. Tail & Empennage
         ["TAIL_LEFT_SIDE"] = {
+            args = {-1},
             critical_damage = 8.0,
             damage_boundary = 0.20,
             droppable = false,
@@ -695,12 +722,14 @@ ki21_sally = {
             children = {"TAIL"},
         },
         ["TAIL_RIGHT_SIDE"] = {
+            args = {-1},
             critical_damage = 8.0,
             damage_boundary = 0.20,
             droppable = false,
             construction = {durability = 2.2, skin = "Aluminum", thickness = 0.0010},
         },
         ["TAIL"] = {
+            args = {-1},
             critical_damage = 11.0,
             damage_boundary = 0.20,
             droppable = true,
@@ -708,6 +737,7 @@ ki21_sally = {
             children = {"FIN_L_BOTTOM", "STABILIZER_L_IN", "STABILIZER_R_IN", "WHEEL_REAR"},
         },
         ["FIN_L_BOTTOM"] = {
+            args = {-1},
             critical_damage = 7.0,
             damage_boundary = 0.20,
             droppable = true,
@@ -718,6 +748,7 @@ ki21_sally = {
             },
         },
         ["FIN_L_TOP"] = {
+            args = {-1},
             critical_damage = 5.0,
             damage_boundary = 0.20,
             droppable = true,
@@ -728,12 +759,14 @@ ki21_sally = {
             },
         },
         ["RUDDER"] = {
+            args = {-1},
             critical_damage = 3.5,
             damage_boundary = 0.50,
             droppable = true,
             construction = {durability = 1.0, skin = "Fabric", thickness = 0.0005},
         },
         ["STABILIZER_L_IN"] = {
+            args = {-1},
             critical_damage = 7.0,
             damage_boundary = 0.20,
             droppable = true,
@@ -744,6 +777,7 @@ ki21_sally = {
             },
         },
         ["STABILIZER_L_OUT"] = {
+            args = {-1},
             critical_damage = 5.0,
             damage_boundary = 0.20,
             droppable = true,
@@ -751,12 +785,14 @@ ki21_sally = {
             children = {"ELEVATOR_L"},
         },
         ["ELEVATOR_L"] = {
+            args = {-1},
             critical_damage = 3.0,
             damage_boundary = 0.50,
             droppable = true,
             construction = {durability = 1.0, skin = "Fabric", thickness = 0.0005},
         },
         ["STABILIZER_R_IN"] = {
+            args = {-1},
             critical_damage = 7.0,
             damage_boundary = 0.20,
             droppable = true,
@@ -767,6 +803,7 @@ ki21_sally = {
             },
         },
         ["STABILIZER_R_OUT"] = {
+            args = {-1},
             critical_damage = 5.0,
             damage_boundary = 0.20,
             droppable = true,
@@ -774,6 +811,7 @@ ki21_sally = {
             children = {"ELEVATOR_R"},
         },
         ["ELEVATOR_R"] = {
+            args = {-1},
             critical_damage = 3.0,
             damage_boundary = 0.50,
             droppable = true,
@@ -782,6 +820,7 @@ ki21_sally = {
 
         -- 8. Undercarriage
         ["WHEEL_L"] = {
+            args = {-1},
             critical_damage = 5.0,
             damage_boundary = 1.0,
             droppable = false,
@@ -789,6 +828,7 @@ ki21_sally = {
             construction = {durability = 2.5, skin = "Steel", thickness = 0.0050, spar = "Rod"},
         },
         ["WHEEL_R"] = {
+            args = {-1},
             critical_damage = 5.0,
             damage_boundary = 1.0,
             droppable = false,
@@ -796,6 +836,7 @@ ki21_sally = {
             construction = {durability = 2.5, skin = "Steel", thickness = 0.0050, spar = "Rod"},
         },
         ["WHEEL_REAR"] = {
+            args = {-1},
             critical_damage = 3.0,
             damage_boundary = 1.0,
             droppable = false,

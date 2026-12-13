@@ -81,15 +81,15 @@ b6n1jill =  {
     attribute           = {wsType_Air, wsType_Airplane, wsType_Intruder, WSTYPE_PLACEHOLDER, "Strategic bombers"},
     Categories          = {},
 	Countries           = {"Japan"},
+    -- FIX v1.4: "Runway" no es una categoria de pista de barco valida en DCS; su presencia
+    -- invalidaba la lista y el Jill no podia despegar de cubierta. Mismo patron que B5N2/D3A2/F4F.
     LandRWCategories = {
         [1] = { Name = "AircraftCarrier" },
         [2] = { Name = "AircraftCarrier With Arresting Gear" },
-        [3] = { Name = "Runway" },
     },
     TakeOffRWCategories = {
         [1] = { Name = "AircraftCarrier" },
         [2] = { Name = "AircraftCarrier With Catapult" },
-        [3] = { Name = "Runway" },
     },
 
 -- ------------------------------------------------------------------------------------------------------------
@@ -406,9 +406,9 @@ SFM_Data = {
         Nu_2                  = 0.0009, -- Helical tip Mach shock loss coefficient
         -- SFM v2.6 2026-12-02: sustituye la calibracion AI-CAL anterior (recortes de potencia y Cx0). Ver claude/sfm-ia-auditoria-estilo-ed.md
         -- AI-TKO 2026-11-28: prioridad despegue: 55 % de la potencia original 1320000 (antes 448800); columna B x3 (resistencia inducida)
-        N_indic_0             = 675238, -- SFM v2.6 2026-12-02: P 1770 CV x 21,536 / 42.1 L (antes recorte de IA)
-        N_fr_0                = 0.0475, -- SFM v2.6: ED x N/1023040
-        N_fr_1                = 0.0132, -- SFM v2.6: ED x N/1023040
+        N_indic_0             = 1302000, -- FIX v1.4: [W] Kasei 25 1770 CV de la hoja v2.7 (antes 675238, la mitad)
+        N_fr_0                = 0.0916, -- FIX v1.4: 0.072 x N_indic_0 / 1023040
+        N_fr_1                = 0.0255, -- FIX v1.4: 0.020 x N_indic_0 / 1023040
         P_oil                 = 495438, -- [Pa] Engine oil operating pressure
         k_oil                 = 0.00004, -- Oil viscosity shearing resistance
         k_piston              = 3000, -- IMEP piston velocity scaler

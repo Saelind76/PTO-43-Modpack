@@ -55,12 +55,14 @@ mount_vfs_texture_path(current_mod_path .. "/Textures/aircraft/yokosukad4y2.zip"
 mount_vfs_texture_path(current_mod_path .. "/Textures/aircraft/Ki45_KAIc.zip")
 mount_vfs_texture_path(current_mod_path .. "/Textures/aircraft/ki_44_hei.zip")
 mount_vfs_texture_path(current_mod_path .. "/Textures/aircraft/t6_texan.zip")
--- BETA 1.3: P-38G, B5N2 Kate, D3A2 Val, Ki-49 Donryu, Ki-21 Sally y H8K2 Emily (ex standalones)
+-- BETA 1.3: P-38G, B5N2 Kate, D3A2 Val, Ki-21 Sally y H8K2 Emily (ex standalones)
+-- El Ki-49 Donryu sale de la release en v1.4: el modelo no esta terminado.
 mount_vfs_texture_path(current_mod_path .. "/Textures/aircraft/P38_PTO.zip")
 mount_vfs_texture_path(current_mod_path .. "/Textures/aircraft/P38_PTO_2.zip")
 mount_vfs_texture_path(current_mod_path .. "/Textures/aircraft/b5n2.zip")
 mount_vfs_texture_path(current_mod_path .. "/Textures/aircraft/d3a2.zip")
-mount_vfs_texture_path(current_mod_path .. "/Textures/aircraft/ki49_donryu.zip")
+-- v1.4: Ki-49 Donryu fuera de la release, el modelo no esta terminado
+-- mount_vfs_texture_path(current_mod_path .. "/Textures/aircraft/ki49_donryu.zip")
 mount_vfs_texture_path(current_mod_path .. "/Textures/aircraft/ki21_sally.zip")
 mount_vfs_texture_path(current_mod_path .. "/Textures/aircraft/ki21_sally_2.zip")
 mount_vfs_texture_path(current_mod_path .. "/Textures/aircraft/h8k2.zip")
@@ -131,7 +133,8 @@ dofile(current_mod_path .. "/database/Aircraft/AT6_Texan.lua")
 dofile(current_mod_path .. "/database/Aircraft/P-38G.lua")
 dofile(current_mod_path .. "/database/Aircraft/b5n2.lua")
 dofile(current_mod_path .. "/database/Aircraft/d3a2.lua")
-dofile(current_mod_path .. "/database/Aircraft/ki49_donryu.lua")
+-- v1.4: Ki-49 Donryu fuera de la release, el modelo no esta terminado
+-- dofile(current_mod_path .. "/database/Aircraft/ki49_donryu.lua")
 dofile(current_mod_path .. "/database/Aircraft/ki21_sally.lua")
 dofile(current_mod_path .. "/database/Aircraft/h8k2.lua")
 
