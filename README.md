@@ -5,7 +5,7 @@ Created by Team PTO '43 (Hawkeye60 & Saelind76).
 
 ## Download
 
-**[BETA 1.2](https://github.com/Saelind76/PTO-43-Modpack/releases/tag/v1.2-beta)** — full mod, no other download needed.
+**[BETA 1.3](https://github.com/Saelind76/PTO-43-Modpack/releases/tag/v1.3-beta)** — full mod, no other download needed.
 
 Install instructions are on the release page. Changes: [CHANGELOG.md](CHANGELOG.md). Bugs and feedback: [Issues](https://github.com/Saelind76/PTO-43-Modpack/issues).
 

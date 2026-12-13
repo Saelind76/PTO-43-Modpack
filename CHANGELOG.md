@@ -3,7 +3,7 @@
 All notable changes to the modpack. Newest version first.
 From 1.1 on, releases are full packages. Older hotfixes are cumulative on top of **1.0 BETA**.
 
-## [Unreleased] — BETA 1.3 (in progress)
+## [1.3-beta] — 2026-12-13
 
 ### AI flight model: SFM v2.6 *(tested in DCS)*
 - The per-aircraft AI power and drag cuts of 1.2 are gone. Every aircraft now uses its **real engine power**, scaled like the Merlin of ED's P-51D: `N_indic_0 = real power [W] × 21.536 / displacement [L]`.
